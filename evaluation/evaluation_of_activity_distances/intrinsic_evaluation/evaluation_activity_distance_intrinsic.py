@@ -250,13 +250,16 @@ if __name__ == '__main__':
     # ==============================================================================
 
     log_list = []
-    log_list.append('Sepsis')
-    log_list.append('BPIC12')
-    log_list.append('BPIC12_A')
-    log_list.append('BPIC12_Complete')
+    # Already finished in this rerun:
+    # log_list.append('Sepsis')
+    # log_list.append('BPIC12')
+    # Omitted for runtime. The paper dropped these logs only for the autoencoder
+    # (>48 h). They are skipped here so the remaining intrinsic rerun stays feasible.
+    # log_list.append('BPIC12_A')
+    # log_list.append('BPIC12_Complete')
     log_list.append('BPIC12_O')
     log_list.append('BPIC12_W')
-    log_list.append('BPIC12_W_Complete')
+    # log_list.append('BPIC12_W_Complete')
     log_list.append('BPIC13_closed_problems')
     log_list.append('BPIC13_incidents')
     log_list.append('BPIC13_open_problems')
@@ -265,9 +268,9 @@ if __name__ == '__main__':
     log_list.append('BPIC15_3')
     log_list.append('BPIC15_4')
     log_list.append('BPIC15_5')
-    log_list.append('BPIC17')
-    log_list.append('BPIC18')
-    log_list.append('BPIC19')
+    # log_list.append('BPIC17')
+    # log_list.append('BPIC18')
+    # log_list.append('BPIC19')
     log_list.append('BPIC20_DomesticDeclarations')
     log_list.append('BPIC20_InternationalDeclarations')
     log_list.append('BPIC20_PermitLog')
@@ -276,8 +279,8 @@ if __name__ == '__main__':
     log_list.append('CCC19')
     log_list.append('Env Permit')
     log_list.append('Helpdesk')
-    log_list.append('Hospital Billing')
-    log_list.append('RTFM')
+    # log_list.append('Hospital Billing')
+    # log_list.append('RTFM')
 
     # ==============================================================================
     # Overview of Configuration
