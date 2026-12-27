@@ -3,6 +3,7 @@
 /event_logs/Hospital Billing - Event Log.xes
 /event_logs/pdc_2020/
 /venv/
+/.venv/
 
 # macOS / editor noise
 **/.DS_Store
