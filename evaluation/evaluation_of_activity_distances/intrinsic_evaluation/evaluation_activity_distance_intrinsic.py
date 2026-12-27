@@ -251,9 +251,6 @@ if __name__ == '__main__':
 
     log_list = []
     log_list.append('Sepsis')
-
-    # Optional: Add more logs below as needed
-    """
     log_list.append('BPIC12')
     log_list.append('BPIC12_A')
     log_list.append('BPIC12_Complete')
@@ -281,7 +278,6 @@ if __name__ == '__main__':
     log_list.append('Helpdesk')
     log_list.append('Hospital Billing')
     log_list.append('RTFM')
-    """
 
     # ==============================================================================
     # Overview of Configuration
