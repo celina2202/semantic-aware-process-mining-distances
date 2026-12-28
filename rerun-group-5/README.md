@@ -1,59 +1,107 @@
-# Simple replication
+# Group 5 replication: Let’s Simply Count
 
-Run the existing paper scripts. Use `PYTHONPATH=.` from the repo root.
+This folder documents how we reran the ICPM 2025 evaluation from Kirchmann et al., *Let’s Simply Count*. We used the existing repository scripts. Extra files live only in `rerun-group-5/`.
 
-## 1. Environment
+Paper headline numbers are averages over the original log sets. Our intrinsic comparison uses 15 recomputed logs, so we compare per log and by subset mean. We do not treat a subset average as the paper headline `0.75`.
+
+## 1. Create the environment
+
+The repository needs Python 3.11.
 
 ```bash
-cd "/Users/celinabeck/Cloned Repositories/semantic-aware-process-mining-distances"
+cd "/path/to/semantic-aware-process-mining-distances"
+python3.11 -m venv .venv
 source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-## 2. Data
+Every later Python command is run from the repository root with the environment activated.
 
-**Required:** the original event logs. Download [Event Logs.zip](https://box.hu-berlin.de/f/aa5905ab235e444b8ffa/) and put the `.xes.gz` files into `event_logs/`. File names must match the scripts exactly, including spaces (`Env Permit.xes.gz`, `Hospital Billing.xes.gz`). `nasa.xes.gz` is used for next-activity prediction only.
+## 2. Download the event logs
 
-**Optional:** the authors' synthetic ground-truth logs. Download [newly_created_logs](https://box.hu-berlin.de/d/7a97101239654eae8e6c/) only if you want a closer numerical match to the paper. That zip is about 2.8 GB and about 24.7 GB unzipped. Unpack it into `evaluation/evaluation_of_activity_distances/intrinsic_evaluation/newly_created_logs/`.
+We downloaded the original logs from
+[https://box.hu-berlin.de/f/aa5905ab235e444b8ffa/](https://box.hu-berlin.de/f/aa5905ab235e444b8ffa/)
+and unpacked the `.xes.gz` files into `event_logs/`. File names must match the scripts, including spaces, for example `Env Permit.xes.gz` and `Hospital Billing.xes.gz`.
 
-Skip that optional download for a normal rerun. With `load_ground_truth_logs = False`, the intrinsic script creates the synthetic logs itself while it runs and writes them under `newly_created_logs/`. Because activity replacement is random, scores can differ from the paper. An exact match is not required for the course.
+We skipped the optional synthetic ground-truth zip
+[newly_created_logs](https://box.hu-berlin.de/d/7a97101239654eae8e6c/).
+With `load_ground_truth_logs = False`, the intrinsic script creates those logs itself. Activity replacement is random, so scores can differ from the paper.
 
-Save the author summary before any rerun overwrites it. Skip this if `rerun-group-5/output/author_intrinsic_results_per_log_and_method.csv` already exists:
+## 3. Save the author intrinsic summary
+
+Before any rerun overwrote the shipped results, we copied the author summary:
 
 ```bash
 mkdir -p rerun-group-5/output
-git show HEAD:results/activity_distances/intrinsic_summary/intrinsic_results_per_log_and_method.csv \
-  > rerun-group-5/output/author_intrinsic_results_per_log_and_method.csv
+cp results/activity_distances/intrinsic_summary/intrinsic_results_per_log_and_method.csv \
+  rerun-group-5/output/author_intrinsic_results_per_log_and_method.csv
 ```
 
-## 3. Intrinsic evaluation
+That file is the baseline for the later comparison.
 
-These logs are already finished: `Sepsis`, `BPIC12`, `BPIC12_O`, `BPIC12_W`, `BPIC13_closed_problems`, `BPIC13_incidents`, `BPIC13_open_problems`. The next run starts at `BPIC20_DomesticDeclarations`.
+## 4. Configure the intrinsic script
 
-In `evaluation/evaluation_of_activity_distances/intrinsic_evaluation/evaluation_activity_distance_intrinsic.py`:
+In `evaluation/evaluation_of_activity_distances/intrinsic_evaluation/evaluation_activity_distance_intrinsic.py` we kept the paper protocol:
 
-- keep `load_ground_truth_logs = False` unless you unpacked the optional synthetic zip; then set it to `True`
-- finished logs are commented out so they are not recomputed
-- these logs are commented out for runtime: `BPIC12_A`, `BPIC12_Complete`, `BPIC12_W_Complete`, `BPIC17`, `BPIC18`, `BPIC19`, `Hospital Billing`, `RTFM`
-- additional runtime exclusion: `BPIC15_1`, `BPIC15_2`, `BPIC15_3`, `BPIC15_4`, `BPIC15_5`. One `BPIC15_1` combination took about 2 h 40 min, mostly from Chiorrini process-model discovery. The other BPIC15 logs have similar size and activity counts.
+- `r_min = 10`
+- `w = 5`
+- `sampling_size = 5`
+- `window_size_list = [3, 5, 9]`
+- `load_ground_truth_logs = False`
 
-The paper omitted the first runtime group only for the autoencoder, because those runs took more than 48 hours. The paper's main intrinsic averages still use all 28 logs. This rerun uses a subset so the remaining work stays feasible. Compare per log, and do not treat a subset average as the paper headline `0.75`.
+A full 28-log intrinsic rerun was too slow for the project window. We therefore commented out these logs in `log_list` and recomputed the remaining 15:
 
-Do not delete the result cache before the next run. The `python` line starts the run. After each log, close the four plot windows, otherwise the script waits.
+Recomputed: `Sepsis`, `BPIC12`, `BPIC12_O`, `BPIC12_W`, `BPIC13_closed_problems`, `BPIC13_incidents`, `BPIC13_open_problems`, `BPIC20_DomesticDeclarations`, `BPIC20_InternationalDeclarations`, `BPIC20_PermitLog`, `BPIC20_PrepaidTravelCost`, `BPIC20_RequestForPayment`, `CCC19`, `Env Permit`, `Helpdesk`.
+
+Omitted for runtime: `BPIC12_A`, `BPIC12_Complete`, `BPIC12_W_Complete`, `BPIC15_1`, `BPIC15_2`, `BPIC15_3`, `BPIC15_4`, `BPIC15_5`, `BPIC17`, `BPIC18`, `BPIC19`, `Hospital Billing`, `RTFM`.
+
+The paper dropped the first group only for the autoencoder, because those runs took more than 48 hours. We also omitted the BPIC15 logs after one `BPIC15_1` combination took about 2 h 40 min, mostly from Chiorrini process-model discovery.
+
+## 5. Run the intrinsic evaluation
+
+We deleted the local result cache once, then started the script:
 
 ```bash
+rm -rf evaluation/evaluation_of_activity_distances/intrinsic_evaluation/results
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/intrinsic_evaluation/evaluation_activity_distance_intrinsic.py
+```
+
+`PYTHONPATH=.` is required. Without it the script cannot import `definitions`.
+
+After each log the script opens four plots and waits until those windows are closed. We closed them so the run could continue.
+
+When a run was interrupted, we kept the finished logs, commented them out in `log_list`, and started the same Python command again. We did not delete the cache after that first start, so finished logs were not recomputed.
+
+## 6. Rebuild the aggregate pickles and export the summary
+
+Logs with fewer than 10 activities write `dfavg_r7`, `dfavg_r4`, or `dfavg_r3`. The exporter reads `dfavg_r10_w5_samplesize_5.pkl`, so we rebuilt the canonical pickles from the raw CSVs first:
+
+```bash
+PYTHONPATH=. python additional_scripts/rebuild_intrinsic_df_avg.py
 PYTHONPATH=. python additional_scripts/export_unified_intrinsic_results_csv.py
 cp results/activity_distances/intrinsic_summary/intrinsic_results_per_log_and_method.csv \
   rerun-group-5/output/intrinsic_results_per_log_and_method.csv
 ```
 
-The export reads every `df_avg` pickle. Logs that were not rerun still contain the author values from the original files. The comparison script keeps only the recomputed logs: `Sepsis`, `BPIC12`, `BPIC12_O`, `BPIC12_W`, `BPIC13_closed_problems`, `BPIC13_incidents`, `BPIC13_open_problems`, the five `BPIC20_*` logs, `CCC19`, `Env Permit`, and `Helpdesk`.
+## 7. Compare author and rerun results
 
-Wait until the remaining logs finish before exporting.
+```bash
+python rerun-group-5/compare_intrinsic_summary.py
+```
 
-## 4. Next-activity prediction
+The shipped exporter swaps `I_nn` and `I_prec` relative to the paper. The comparison script remaps both CSVs so `I_nn` is nearest neighbour (`precision@1`). It compares only the 15 recomputed logs.
 
-The logs are already in `raw_datasets_paper/`. Copy them, then run the Evermann scripts:
+Outputs:
+
+- `rerun-group-5/output/intrinsic_comparison_summary.md`
+- `rerun-group-5/output/intrinsic_comparison_mean_by_method.csv`
+- `rerun-group-5/output/intrinsic_comparison_per_log_and_method.csv`
+
+On those 15 logs the comparison covered 719 rows, with no missing author or rerun rows. Mean absolute deltas were `I_comp` 0.006, `I_nn` 0.015, `I_prec` 0.013, and `I_tri` 0.007. For Act-Act N-Gram PMI w=3, the subset nearest-neighbour mean was 0.7335 for the authors and 0.7350 in our rerun.
+
+## 8. Next-activity prediction
+
+These commands have not been run yet in this replication. The logs are in `raw_datasets_paper/`. Copy them, then run the Evermann scripts:
 
 ```bash
 mkdir -p evaluation/evaluation_of_activity_distances/next_activity_prediction/raw_datasets
@@ -63,9 +111,11 @@ PYTHONPATH=. python evaluation/evaluation_of_activity_distances/next_activity_pr
 PYTHONPATH=. python additional_scripts/calculate_next_activity_results_everman.py
 ```
 
-## 5. Runtime
+## 9. Runtime analysis
 
-Needs `BPIC15_1.xes.gz` and `BPIC19.xes.gz` in `event_logs/`. In `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`, change the deterministic `log_list` from `["Sepsis"]` to `["BPIC15_1", "BPIC19"]`.
+These commands have not been run yet in this replication. `BPIC15_1.xes.gz` and `BPIC19.xes.gz` stay in `event_logs/` for this experiment, even though those logs were omitted from the intrinsic rerun.
+
+In `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`, change the deterministic `log_list` from `["Sepsis"]` to `["BPIC15_1", "BPIC19"]`. Then run:
 
 ```bash
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py --mode deterministic --repetitions 5
@@ -73,12 +123,6 @@ PYTHONPATH=. python evaluation/evaluation_of_activity_distances/runtime_analysis
 
 Skip the autoencoder unless CUDA is available.
 
-## 6. Compare
+## Paper headline checks
 
-```bash
-python rerun-group-5/compare_intrinsic_summary.py
-```
-
-The comparison remaps `I_nn` and `I_prec`, because the shipped exporter swaps those two columns relative to the paper. It compares only the 15 recomputed logs, not the full 28-log author table.
-
-Paper headline checks: Act-Act seq. PMI w=3 nearest neighbour `0.75`, triplet `0.83`; substitution scores w=3 `0.61`; act2vec CBOW w=3 `0.58`; next-activity Act-Context seq. PMI w=9 `0.64`; Evermann random init `0.50`; runtime Act-Act no PMI w=3 on BPIC19 `1.51` s.
+Act-Act seq. PMI w=3 nearest neighbour `0.75`, triplet `0.83`; substitution scores w=3 `0.61`; act2vec CBOW w=3 `0.58`; next-activity Act-Context seq. PMI w=9 `0.64`; Evermann random init `0.50`; runtime Act-Act no PMI w=3 on BPIC19 `1.51` s.
