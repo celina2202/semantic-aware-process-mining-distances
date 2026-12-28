@@ -449,8 +449,9 @@ if __name__ == '__main__':
         from evaluation.data_util.util_activity_distances_intrinsic import add_window_size_evaluation as _add_ws_det
         window_size_list = [3, 5, 9]
         activity_distance_functions = _add_ws_det(activity_distance_functions, window_size_list)
-        activity_distance_functions.append("Gamallo Fernandez 2023 Context Based w_3")
-        log_list = ["Sepsis"]
+        # Autoencoder baseline needs CUDA. Skip it on this CPU-only rerun.
+        # activity_distance_functions.append("Gamallo Fernandez 2023 Context Based w_3")
+        log_list = ["BPIC15_1", "BPIC19"]
 
         print(f"Evaluating deterministic runtimes with {number_of_repetitions} repetitions...")
         runtime_results = evaluate_runtime(activity_distance_functions, log_list, number_of_repetitions, verbose=verbose)

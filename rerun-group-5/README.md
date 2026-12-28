@@ -101,27 +101,38 @@ On those 15 logs the comparison covered 719 rows, with no missing author or reru
 
 ## 8. Next-activity prediction
 
-These commands have not been run yet in this replication. The logs are in `raw_datasets_paper/`. Copy them, then run the Evermann scripts:
+This machine has no CUDA GPU. TensorFlow in the Evermann script is therefore forced to CPU, and the Gamallo autoencoder is commented out in `next_activity_prediction_everman.py`.
+
+The author Evermann results are saved in `rerun-group-5/output/author_results_everman/`.
+
+The 20 paper logs are in `raw_datasets/`. Three file names were changed so they match the committed splits and the result folders used by the analysis script:
+
+- `BPI_Challenge_2012_A.xes.gz` → `BPIC12_A.xes.gz`
+- `BPI_Challenge_2012_O.xes.gz` → `BPIC12_O.xes.gz`
+- `BPI_Challenge_2012_W.xes.gz` → `BPIC12_W.xes.gz`
+
+The duplicate `BPI_Challenge_2013_closed_problems.xes.gz` was removed because `BPIC13_closed_problems.xes.gz` is already present.
+
+Then run:
 
 ```bash
-mkdir -p evaluation/evaluation_of_activity_distances/next_activity_prediction/raw_datasets
-cp evaluation/evaluation_of_activity_distances/next_activity_prediction/raw_datasets_paper/*.xes.gz \
-  evaluation/evaluation_of_activity_distances/next_activity_prediction/raw_datasets/
+rm -rf evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman
+mkdir -p evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/next_activity_prediction/next_activity_prediction_everman.py
 PYTHONPATH=. python additional_scripts/calculate_next_activity_results_everman.py
 ```
 
+The `rm` step keeps leftover author files, including Gamallo, out of the rerun averages. Close the plot windows from the calculate script.
+
 ## 9. Runtime analysis
 
-These commands have not been run yet in this replication. `BPIC15_1.xes.gz` and `BPIC19.xes.gz` stay in `event_logs/` for this experiment, even though those logs were omitted from the intrinsic rerun.
+`BPIC15_1.xes.gz` and `BPIC19.xes.gz` stay in `event_logs/` for this experiment, even though those logs were omitted from the intrinsic rerun.
 
-In `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`, change the deterministic `log_list` from `["Sepsis"]` to `["BPIC15_1", "BPIC19"]`. Then run:
+In `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`, the deterministic `log_list` is set to `["BPIC15_1", "BPIC19"]`, and Gamallo is commented out because there is no CUDA GPU.
 
 ```bash
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py --mode deterministic --repetitions 5
 ```
-
-Skip the autoencoder unless CUDA is available.
 
 ## Paper headline checks
 

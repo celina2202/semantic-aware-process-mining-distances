@@ -12,7 +12,8 @@ import os, sys, copy, random, time, re
 from datetime import datetime
 import numpy as np
 
-os.environ["CUDA_VISIBLE_DEVICES"] = "0"
+# CPU only: this rerun has no CUDA GPU.
+os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
 os.environ["TF_DETERMINISTIC_OPS"] = "1"
 import tensorflow as tf
 from tensorflow.python.keras.backend import set_session
@@ -206,7 +207,8 @@ from evaluation.data_util.util_activity_distances_intrinsic import add_window_si
 window_size_list = [3, 5, 9]
 
 encoding_methods = add_window_size_evaluation(embedding_methods, window_size_list)
-encoding_methods.append("Gamallo Fernandez 2023 Context Based w_3")
+# Autoencoder baseline needs CUDA. Skip it on this CPU-only rerun.
+# encoding_methods.append("Gamallo Fernandez 2023 Context Based w_3")
 
 
 print("Encoding methods to evaluate:")
