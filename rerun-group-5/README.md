@@ -27,15 +27,16 @@ git show HEAD:results/activity_distances/intrinsic_summary/intrinsic_results_per
 
 ## 3. Intrinsic evaluation
 
-`Sepsis` and `BPIC12` are already finished. The next run uses the remaining feasible logs.
+These logs are already finished: `Sepsis`, `BPIC12`, `BPIC12_O`, `BPIC12_W`, `BPIC13_closed_problems`, `BPIC13_incidents`, `BPIC13_open_problems`. The next run starts at `BPIC20_DomesticDeclarations`.
 
 In `evaluation/evaluation_of_activity_distances/intrinsic_evaluation/evaluation_activity_distance_intrinsic.py`:
 
 - keep `load_ground_truth_logs = False` unless you unpacked the optional synthetic zip; then set it to `True`
-- `Sepsis` and `BPIC12` are commented out so they are not recomputed
-- these logs are also commented out for runtime: `BPIC12_A`, `BPIC12_Complete`, `BPIC12_W_Complete`, `BPIC17`, `BPIC18`, `BPIC19`, `Hospital Billing`, `RTFM`
+- finished logs are commented out so they are not recomputed
+- these logs are commented out for runtime: `BPIC12_A`, `BPIC12_Complete`, `BPIC12_W_Complete`, `BPIC17`, `BPIC18`, `BPIC19`, `Hospital Billing`, `RTFM`
+- additional runtime exclusion: `BPIC15_1`, `BPIC15_2`, `BPIC15_3`, `BPIC15_4`, `BPIC15_5`. One `BPIC15_1` combination took about 2 h 40 min, mostly from Chiorrini process-model discovery. The other BPIC15 logs have similar size and activity counts.
 
-The paper omitted that second group only for the autoencoder, because those runs took more than 48 hours. The paper's main intrinsic averages still use all 28 logs. This rerun uses a subset so the remaining work stays feasible. Compare per log, and do not treat a subset average as the paper headline `0.75`.
+The paper omitted the first runtime group only for the autoencoder, because those runs took more than 48 hours. The paper's main intrinsic averages still use all 28 logs. This rerun uses a subset so the remaining work stays feasible. Compare per log, and do not treat a subset average as the paper headline `0.75`.
 
 Do not delete the result cache before the next run. The `python` line starts the run. After each log, close the four plot windows, otherwise the script waits.
 
@@ -46,7 +47,7 @@ cp results/activity_distances/intrinsic_summary/intrinsic_results_per_log_and_me
   rerun-group-5/output/intrinsic_results_per_log_and_method.csv
 ```
 
-The export reads every `df_avg` pickle. Logs that were not rerun still contain the author values from the original files. Compare only the logs that this rerun actually recomputed: `Sepsis`, `BPIC12`, and the 18 logs still active in `log_list`.
+The export reads every `df_avg` pickle. Logs that were not rerun still contain the author values from the original files. Compare only the logs that this rerun actually recomputed: the finished logs listed above, plus the logs still active in `log_list` after they finish.
 
 Wait until the remaining logs finish before exporting.
 
