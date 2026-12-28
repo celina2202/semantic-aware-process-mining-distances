@@ -7,6 +7,7 @@ Expected inputs:
 
 The shipped exporter swaps I_nn and I_prec relative to the paper.
 This script remaps both files so I_nn is nearest neighbour (precision@1).
+Only the logs recomputed in this rerun are compared.
 """
 
 from __future__ import annotations
@@ -23,6 +24,23 @@ OURS_CSV = OUTPUT_DIR / "intrinsic_results_per_log_and_method.csv"
 
 METRICS = ("I_comp", "I_nn", "I_prec", "I_tri")
 REQUIRED_COLUMNS = ("log_name", "method", "I_comp", "I_nn", "I_prec", "I_tri")
+RELEVANT_LOGS = (
+    "Sepsis",
+    "BPIC12",
+    "BPIC12_O",
+    "BPIC12_W",
+    "BPIC13_closed_problems",
+    "BPIC13_incidents",
+    "BPIC13_open_problems",
+    "BPIC20_DomesticDeclarations",
+    "BPIC20_InternationalDeclarations",
+    "BPIC20_PermitLog",
+    "BPIC20_PrepaidTravelCost",
+    "BPIC20_RequestForPayment",
+    "CCC19",
+    "Env Permit",
+    "Helpdesk",
+)
 
 
 def remap_exported_metrics(row: dict[str, str]) -> dict[str, float | str]:
@@ -58,6 +76,13 @@ def load_summary(path: Path, label: str) -> dict[tuple[str, str], dict[str, floa
     if not rows:
         raise ValueError(f"{label} CSV is empty: {path}")
     return rows
+
+
+def filter_relevant_logs(
+    rows: dict[tuple[str, str], dict[str, float | str]],
+) -> dict[tuple[str, str], dict[str, float | str]]:
+    relevant = set(RELEVANT_LOGS)
+    return {key: row for key, row in rows.items() if key[0] in relevant}
 
 
 def compare_rows(
@@ -130,6 +155,7 @@ def write_markdown(
     lines = [
         "# Intrinsic summary comparison",
         "",
+        f"- Compared logs: {', '.join(RELEVANT_LOGS)}",
         f"- Compared rows: {len(compared)}",
         f"- Missing in ours: {len(missing_ours)}",
         f"- Missing in author: {len(missing_author)}",
@@ -182,6 +208,8 @@ def main() -> int:
         )
         return 1
 
+    author = filter_relevant_logs(author)
+    ours = filter_relevant_logs(ours)
     compared, missing_ours, missing_author = compare_rows(author, ours)
     if not compared:
         print("No overlapping (log_name, method) rows to compare.", file=sys.stderr)
@@ -204,7 +232,7 @@ def main() -> int:
         missing_author,
     )
 
-    print(f"Compared {len(compared)} rows.")
+    print(f"Compared {len(compared)} rows across {len(RELEVANT_LOGS)} rerun logs.")
     print(f"Wrote {OUTPUT_DIR / 'intrinsic_comparison_per_log_and_method.csv'}")
     print(f"Wrote {OUTPUT_DIR / 'intrinsic_comparison_mean_by_method.csv'}")
     print(f"Wrote {OUTPUT_DIR / 'intrinsic_comparison_summary.md'}")

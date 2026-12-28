@@ -47,7 +47,7 @@ cp results/activity_distances/intrinsic_summary/intrinsic_results_per_log_and_me
   rerun-group-5/output/intrinsic_results_per_log_and_method.csv
 ```
 
-The export reads every `df_avg` pickle. Logs that were not rerun still contain the author values from the original files. Compare only the logs that this rerun actually recomputed: the finished logs listed above, plus the logs still active in `log_list` after they finish.
+The export reads every `df_avg` pickle. Logs that were not rerun still contain the author values from the original files. The comparison script keeps only the recomputed logs: `Sepsis`, `BPIC12`, `BPIC12_O`, `BPIC12_W`, `BPIC13_closed_problems`, `BPIC13_incidents`, `BPIC13_open_problems`, the five `BPIC20_*` logs, `CCC19`, `Env Permit`, and `Helpdesk`.
 
 Wait until the remaining logs finish before exporting.
 
@@ -79,6 +79,6 @@ Skip the autoencoder unless CUDA is available.
 python rerun-group-5/compare_intrinsic_summary.py
 ```
 
-The comparison remaps `I_nn` and `I_prec`, because the shipped exporter swaps those two columns relative to the paper.
+The comparison remaps `I_nn` and `I_prec`, because the shipped exporter swaps those two columns relative to the paper. It compares only the 15 recomputed logs, not the full 28-log author table.
 
 Paper headline checks: Act-Act seq. PMI w=3 nearest neighbour `0.75`, triplet `0.83`; substitution scores w=3 `0.61`; act2vec CBOW w=3 `0.58`; next-activity Act-Context seq. PMI w=9 `0.64`; Evermann random init `0.50`; runtime Act-Act no PMI w=3 on BPIC19 `1.51` s.
