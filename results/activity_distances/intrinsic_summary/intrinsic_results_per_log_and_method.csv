@@ -1,50 +1,50 @@
 log_name,method,I_comp,I_nn,I_prec,I_tri
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9189,0.8757,0.8752,0.9429
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.8665,0.7747,0.7403,0.8936
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.8016,0.6557,0.6405,0.8674
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8937,0.8676,0.8654,0.9394
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.7782,0.7386,0.7101,0.8844
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.6553,0.6092,0.5904,0.8386
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.8106,0.7369,0.7126,0.9227
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.6355,0.6568,0.6232,0.8712
-BPIC12,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.5564,0.5659,0.5247,0.8237
-BPIC12,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9043,0.8762,0.8793,0.9335
-BPIC12,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.8302,0.7776,0.766,0.8692
-BPIC12,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7863,0.6484,0.6293,0.7429
-BPIC12,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.8884,0.8649,0.8657,0.9308
-BPIC12,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.7545,0.736,0.7234,0.8599
-BPIC12,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.6255,0.6114,0.5937,0.7187
-BPIC12,Activity-Activitiy Co Occurrence N-Gram w_3,0.8041,0.7179,0.6868,0.9116
-BPIC12,Activity-Activitiy Co Occurrence N-Gram w_5,0.6074,0.692,0.6507,0.8525
-BPIC12,Activity-Activitiy Co Occurrence N-Gram w_9,0.5377,0.604,0.5758,0.7915
-BPIC12,Activity-Context Bag Of Words PMI w_3,0.744,0.8138,0.8052,0.89
-BPIC12,Activity-Context Bag Of Words PMI w_5,0.5884,0.6993,0.6856,0.7928
-BPIC12,Activity-Context Bag Of Words PMI w_9,0.4587,0.5934,0.5905,0.6641
-BPIC12,Activity-Context Bag Of Words PPMI w_3,0.6283,0.7847,0.7706,0.8841
-BPIC12,Activity-Context Bag Of Words PPMI w_5,0.5107,0.6953,0.6814,0.7898
-BPIC12,Activity-Context Bag Of Words PPMI w_9,0.4278,0.5921,0.5885,0.6435
-BPIC12,Activity-Context Bag Of Words w_3,0.623,0.691,0.6398,0.8734
-BPIC12,Activity-Context Bag Of Words w_5,0.5359,0.6639,0.6181,0.8034
-BPIC12,Activity-Context Bag Of Words w_9,0.5237,0.6216,0.5985,0.6879
-BPIC12,Activity-Context N-Grams PMI w_3,0.7233,0.8172,0.8113,0.8903
-BPIC12,Activity-Context N-Grams PMI w_5,0.5584,0.7476,0.7386,0.8046
-BPIC12,Activity-Context N-Grams PMI w_9,0.4293,0.6634,0.6561,0.6756
-BPIC12,Activity-Context N-Grams PPMI w_3,0.6115,0.7862,0.7703,0.8848
-BPIC12,Activity-Context N-Grams PPMI w_5,0.4891,0.7399,0.7258,0.804
-BPIC12,Activity-Context N-Grams PPMI w_9,0.4034,0.6633,0.6561,0.691
-BPIC12,Activity-Context N-Grams w_3,0.6226,0.702,0.6612,0.8748
-BPIC12,Activity-Context N-Grams w_5,0.533,0.7201,0.6966,0.8106
-BPIC12,Activity-Context N-Grams w_9,0.5018,0.6519,0.6333,0.6915
-BPIC12,Bose 2009 Substitution Scores w_3,0.7616,0.6874,0.6511,0.8877
-BPIC12,Bose 2009 Substitution Scores w_5,0.7295,0.704,0.6797,0.8467
-BPIC12,Bose 2009 Substitution Scores w_9,0.6784,0.6202,0.5948,0.7964
-BPIC12,Chiorrini 2022 Embedding Process Structure,0.9868,0.7202,0.7347,0.9254
-BPIC12,De Koninck 2018 act2vec CBOW w_3,0.7662,0.6419,0.6315,0.812
-BPIC12,De Koninck 2018 act2vec CBOW w_5,0.7568,0.6405,0.6398,0.7992
-BPIC12,De Koninck 2018 act2vec CBOW w_9,0.7424,0.6356,0.6378,0.7813
-BPIC12,De Koninck 2018 act2vec skip-gram w_3,0.7211,0.5959,0.5937,0.8399
-BPIC12,De Koninck 2018 act2vec skip-gram w_5,0.7032,0.5773,0.5837,0.8081
-BPIC12,De Koninck 2018 act2vec skip-gram w_9,0.6832,0.5555,0.5654,0.7652
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9148,0.8493,0.8589,0.9393
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.8733,0.7783,0.7588,0.9021
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.8073,0.662,0.6619,0.878
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8877,0.8462,0.8533,0.9359
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.7909,0.7412,0.7276,0.8914
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.667,0.6257,0.615,0.8505
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.8144,0.7143,0.7164,0.9153
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.6575,0.6682,0.6422,0.8794
+BPIC12,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.5778,0.5842,0.5557,0.8395
+BPIC12,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.8991,0.8594,0.8717,0.9326
+BPIC12,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.8384,0.7748,0.7636,0.8848
+BPIC12,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7977,0.6544,0.6371,0.7558
+BPIC12,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.8834,0.8468,0.8588,0.9296
+BPIC12,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.7685,0.7352,0.7269,0.8731
+BPIC12,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.6409,0.629,0.6052,0.7317
+BPIC12,Activity-Activitiy Co Occurrence N-Gram w_3,0.8086,0.6992,0.7008,0.9076
+BPIC12,Activity-Activitiy Co Occurrence N-Gram w_5,0.6281,0.6973,0.6704,0.8681
+BPIC12,Activity-Activitiy Co Occurrence N-Gram w_9,0.5603,0.6138,0.5886,0.8004
+BPIC12,Activity-Context Bag Of Words PMI w_3,0.7489,0.7944,0.7798,0.8834
+BPIC12,Activity-Context Bag Of Words PMI w_5,0.601,0.7126,0.7027,0.8036
+BPIC12,Activity-Context Bag Of Words PMI w_9,0.4754,0.6151,0.6187,0.6769
+BPIC12,Activity-Context Bag Of Words PPMI w_3,0.6377,0.7751,0.763,0.8789
+BPIC12,Activity-Context Bag Of Words PPMI w_5,0.5273,0.7099,0.6999,0.8016
+BPIC12,Activity-Context Bag Of Words PPMI w_9,0.4464,0.6141,0.6183,0.6627
+BPIC12,Activity-Context Bag Of Words w_3,0.6349,0.6825,0.6313,0.8694
+BPIC12,Activity-Context Bag Of Words w_5,0.5559,0.6886,0.6629,0.8115
+BPIC12,Activity-Context Bag Of Words w_9,0.5474,0.6409,0.6301,0.6943
+BPIC12,Activity-Context N-Grams PMI w_3,0.7284,0.8014,0.7948,0.8838
+BPIC12,Activity-Context N-Grams PMI w_5,0.5692,0.7638,0.761,0.8147
+BPIC12,Activity-Context N-Grams PMI w_9,0.4442,0.6825,0.676,0.6868
+BPIC12,Activity-Context N-Grams PPMI w_3,0.6216,0.7727,0.7601,0.8791
+BPIC12,Activity-Context N-Grams PPMI w_5,0.5053,0.7501,0.7435,0.814
+BPIC12,Activity-Context N-Grams PPMI w_9,0.4197,0.6824,0.676,0.6974
+BPIC12,Activity-Context N-Grams w_3,0.635,0.7001,0.6594,0.8709
+BPIC12,Activity-Context N-Grams w_5,0.5529,0.7377,0.7249,0.8185
+BPIC12,Activity-Context N-Grams w_9,0.5236,0.6701,0.6553,0.6971
+BPIC12,Bose 2009 Substitution Scores w_3,0.7597,0.7046,0.6733,0.8861
+BPIC12,Bose 2009 Substitution Scores w_5,0.7341,0.7193,0.6945,0.8577
+BPIC12,Bose 2009 Substitution Scores w_9,0.6752,0.6329,0.6127,0.7921
+BPIC12,Chiorrini 2022 Embedding Process Structure,0.9897,0.7519,0.7833,0.9405
+BPIC12,De Koninck 2018 act2vec CBOW w_3,0.7796,0.6684,0.6667,0.8239
+BPIC12,De Koninck 2018 act2vec CBOW w_5,0.7696,0.6646,0.6703,0.8124
+BPIC12,De Koninck 2018 act2vec CBOW w_9,0.7607,0.6643,0.6631,0.8027
+BPIC12,De Koninck 2018 act2vec skip-gram w_3,0.7385,0.63,0.6165,0.8522
+BPIC12,De Koninck 2018 act2vec skip-gram w_5,0.7135,0.5979,0.6008,0.8121
+BPIC12,De Koninck 2018 act2vec skip-gram w_9,0.6915,0.5692,0.5787,0.7726
 BPIC12,Unit Distance,0.0,0.0275,0.0505,0.0
 BPIC12_A,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8403,0.7723,0.7704,0.8412
 BPIC12_A,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.7639,0.7377,0.7672,0.7392
@@ -141,100 +141,100 @@ BPIC12_Complete,De Koninck 2018 act2vec skip-gram w_3,0.7413,0.6513,0.6464,0.852
 BPIC12_Complete,De Koninck 2018 act2vec skip-gram w_5,0.7175,0.6244,0.6212,0.8245
 BPIC12_Complete,De Koninck 2018 act2vec skip-gram w_9,0.6971,0.597,0.5907,0.8018
 BPIC12_Complete,Unit Distance,0.0,0.0356,0.0567,0.0
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8872,0.826,0.8206,0.9189
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.814,0.7693,0.7592,0.8149
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.8589,0.7584,0.7428,0.9137
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8849,0.826,0.8206,0.9245
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.814,0.7693,0.7592,0.8149
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.8059,0.7035,0.7101,0.8209
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.8375,0.7906,0.768,0.8982
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7705,0.7403,0.7393,0.7854
-BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.702,0.7087,0.7101,0.7504
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.8156,0.8029,0.8074,0.8358
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.7274,0.7334,0.7333,0.7376
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7071,0.7172,0.7101,0.71
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.8127,0.8029,0.8074,0.8472
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.7274,0.7334,0.7333,0.7376
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.7076,0.7168,0.7098,0.7098
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram w_3,0.7831,0.8155,0.8071,0.8499
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram w_5,0.7158,0.7462,0.7389,0.7392
-BPIC12_O,Activity-Activitiy Co Occurrence N-Gram w_9,0.6847,0.7124,0.7048,0.7088
-BPIC12_O,Activity-Context Bag Of Words PMI w_3,0.8104,0.7253,0.7253,0.8508
-BPIC12_O,Activity-Context Bag Of Words PMI w_5,0.767,0.625,0.6292,0.7643
-BPIC12_O,Activity-Context Bag Of Words PMI w_9,0.5318,0.638,0.6339,0.7566
-BPIC12_O,Activity-Context Bag Of Words PPMI w_3,0.7641,0.7432,0.7382,0.8369
-BPIC12_O,Activity-Context Bag Of Words PPMI w_5,0.6975,0.615,0.5942,0.7103
-BPIC12_O,Activity-Context Bag Of Words PPMI w_9,0.4852,0.5827,0.5807,0.6854
-BPIC12_O,Activity-Context Bag Of Words w_3,0.7615,0.6346,0.6356,0.8061
-BPIC12_O,Activity-Context Bag Of Words w_5,0.7003,0.6181,0.6188,0.7174
-BPIC12_O,Activity-Context Bag Of Words w_9,0.616,0.632,0.6355,0.6959
-BPIC12_O,Activity-Context N-Grams PMI w_3,0.7971,0.7362,0.7369,0.8367
-BPIC12_O,Activity-Context N-Grams PMI w_5,0.7409,0.624,0.63,0.7181
-BPIC12_O,Activity-Context N-Grams PMI w_9,0.434,0.6383,0.6356,0.6958
-BPIC12_O,Activity-Context N-Grams PPMI w_3,0.7584,0.7547,0.7498,0.838
-BPIC12_O,Activity-Context N-Grams PPMI w_5,0.6847,0.6478,0.6465,0.72
-BPIC12_O,Activity-Context N-Grams PPMI w_9,0.4102,0.6403,0.6359,0.6962
-BPIC12_O,Activity-Context N-Grams w_3,0.7615,0.6673,0.6629,0.8242
-BPIC12_O,Activity-Context N-Grams w_5,0.7003,0.6206,0.6188,0.7174
-BPIC12_O,Activity-Context N-Grams w_9,0.6478,0.6364,0.6312,0.6949
-BPIC12_O,Bose 2009 Substitution Scores w_3,0.6599,0.7342,0.6582,0.8768
-BPIC12_O,Bose 2009 Substitution Scores w_5,0.6002,0.6987,0.6306,0.8459
-BPIC12_O,Bose 2009 Substitution Scores w_9,0.5619,0.5976,0.5409,0.7604
-BPIC12_O,Chiorrini 2022 Embedding Process Structure,0.9987,0.8544,0.8713,0.9475
-BPIC12_O,De Koninck 2018 act2vec CBOW w_3,0.4969,0.3571,0.3594,0.6137
-BPIC12_O,De Koninck 2018 act2vec CBOW w_5,0.4949,0.3554,0.3484,0.6179
-BPIC12_O,De Koninck 2018 act2vec CBOW w_9,0.4907,0.359,0.3609,0.6199
-BPIC12_O,De Koninck 2018 act2vec skip-gram w_3,0.5385,0.4582,0.4195,0.7661
-BPIC12_O,De Koninck 2018 act2vec skip-gram w_5,0.5348,0.4714,0.4373,0.7759
-BPIC12_O,De Koninck 2018 act2vec skip-gram w_9,0.536,0.4617,0.4266,0.7762
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8751,0.8126,0.801,0.907
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.8063,0.7923,0.8099,0.7969
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.8546,0.758,0.7438,0.9118
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8722,0.8126,0.801,0.916
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.8063,0.7923,0.8099,0.7969
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.7978,0.7013,0.7106,0.8064
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.8236,0.7762,0.7484,0.891
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7636,0.7794,0.7946,0.7768
+BPIC12_O,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.697,0.7028,0.7053,0.7471
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.804,0.8296,0.843,0.819
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.7196,0.7745,0.7881,0.7261
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7025,0.7746,0.787,0.7051
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.7978,0.8296,0.843,0.8378
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.7196,0.7745,0.7881,0.7261
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.7029,0.7734,0.7864,0.7048
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram w_3,0.7682,0.8477,0.8443,0.843
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram w_5,0.7099,0.7895,0.7937,0.7283
+BPIC12_O,Activity-Activitiy Co Occurrence N-Gram w_9,0.6793,0.7658,0.7709,0.7018
+BPIC12_O,Activity-Context Bag Of Words PMI w_3,0.7993,0.7145,0.7089,0.8409
+BPIC12_O,Activity-Context Bag Of Words PMI w_5,0.7604,0.6578,0.6778,0.7506
+BPIC12_O,Activity-Context Bag Of Words PMI w_9,0.5167,0.6274,0.6229,0.7502
+BPIC12_O,Activity-Context Bag Of Words PPMI w_3,0.7518,0.7323,0.7257,0.8277
+BPIC12_O,Activity-Context Bag Of Words PPMI w_5,0.69,0.666,0.6767,0.6937
+BPIC12_O,Activity-Context Bag Of Words PPMI w_9,0.468,0.5762,0.5693,0.6797
+BPIC12_O,Activity-Context Bag Of Words w_3,0.7464,0.619,0.6222,0.7971
+BPIC12_O,Activity-Context Bag Of Words w_5,0.6957,0.6535,0.6675,0.7041
+BPIC12_O,Activity-Context Bag Of Words w_9,0.6077,0.6179,0.6168,0.6882
+BPIC12_O,Activity-Context N-Grams PMI w_3,0.7856,0.7691,0.7806,0.8276
+BPIC12_O,Activity-Context N-Grams PMI w_5,0.7353,0.6638,0.6765,0.7044
+BPIC12_O,Activity-Context N-Grams PMI w_9,0.415,0.6886,0.7058,0.6888
+BPIC12_O,Activity-Context N-Grams PPMI w_3,0.7468,0.7891,0.7974,0.8295
+BPIC12_O,Activity-Context N-Grams PPMI w_5,0.679,0.6877,0.7025,0.707
+BPIC12_O,Activity-Context N-Grams PPMI w_9,0.3899,0.6919,0.708,0.6899
+BPIC12_O,Activity-Context N-Grams w_3,0.7464,0.6997,0.7077,0.8166
+BPIC12_O,Activity-Context N-Grams w_5,0.6957,0.6611,0.6699,0.7041
+BPIC12_O,Activity-Context N-Grams w_9,0.6408,0.6828,0.6908,0.6869
+BPIC12_O,Bose 2009 Substitution Scores w_3,0.6415,0.721,0.6522,0.8729
+BPIC12_O,Bose 2009 Substitution Scores w_5,0.593,0.6786,0.6219,0.8376
+BPIC12_O,Bose 2009 Substitution Scores w_9,0.5545,0.5902,0.5407,0.7489
+BPIC12_O,Chiorrini 2022 Embedding Process Structure,0.9997,0.8836,0.8946,0.9466
+BPIC12_O,De Koninck 2018 act2vec CBOW w_3,0.4868,0.3351,0.328,0.6018
+BPIC12_O,De Koninck 2018 act2vec CBOW w_5,0.4818,0.3466,0.3361,0.5996
+BPIC12_O,De Koninck 2018 act2vec CBOW w_9,0.4791,0.3606,0.3364,0.5987
+BPIC12_O,De Koninck 2018 act2vec skip-gram w_3,0.5298,0.4435,0.4086,0.7656
+BPIC12_O,De Koninck 2018 act2vec skip-gram w_5,0.5312,0.4518,0.4141,0.7686
+BPIC12_O,De Koninck 2018 act2vec skip-gram w_9,0.5291,0.4821,0.4393,0.7757
 BPIC12_O,Gamallo Fernandez 2023 Context Based w_3,0.2502,0.0553,0.0353,0.3889
 BPIC12_O,Unit Distance,0.0,0.1128,0.1073,0.0
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8145,0.6365,0.7015,0.8516
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.5595,0.4966,0.3814,0.8302
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.5223,0.4405,0.3682,0.7253
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.7896,0.5649,0.6203,0.8177
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.1979,0.1375,0.0637,0.6025
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.1215,0.0964,0.0184,0.565
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.7318,0.5438,0.553,0.8082
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.1513,0.0704,0.0298,0.5083
-BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.0865,0.0634,0.0,0.51
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.8144,0.6365,0.7001,0.8512
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.5319,0.5218,0.4361,0.8158
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.4318,0.2383,0.1685,0.4711
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.7895,0.5639,0.6197,0.8173
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.1175,0.0897,0.005,0.5686
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.0119,0.0831,0.0437,0.2362
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram w_3,0.7298,0.5387,0.5495,0.8047
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram w_5,0.1111,0.0911,0.0706,0.467
-BPIC12_W,Activity-Activitiy Co Occurrence N-Gram w_9,0.0096,0.0703,0.0,0.4883
-BPIC12_W,Activity-Context Bag Of Words PMI w_3,0.3748,0.4903,0.4806,0.7227
-BPIC12_W,Activity-Context Bag Of Words PMI w_5,0.1253,0.0523,0.0519,0.1679
-BPIC12_W,Activity-Context Bag Of Words PMI w_9,0.086,0.0464,0.0294,0.166
-BPIC12_W,Activity-Context Bag Of Words PPMI w_3,0.1064,0.3912,0.3284,0.6659
-BPIC12_W,Activity-Context Bag Of Words PPMI w_5,0.0,0.0004,0.0,0.0
-BPIC12_W,Activity-Context Bag Of Words PPMI w_9,0.0,0.0102,0.0,0.0013
-BPIC12_W,Activity-Context Bag Of Words w_3,0.0763,0.1366,0.0083,0.5956
-BPIC12_W,Activity-Context Bag Of Words w_5,0.0,0.0004,0.0,0.0502
-BPIC12_W,Activity-Context Bag Of Words w_9,0.0,0.0081,0.0,0.0851
-BPIC12_W,Activity-Context N-Grams PMI w_3,0.3453,0.468,0.45,0.7086
-BPIC12_W,Activity-Context N-Grams PMI w_5,0.1105,0.0517,0.0533,0.1548
-BPIC12_W,Activity-Context N-Grams PMI w_9,0.0323,0.1349,0.1411,0.1898
-BPIC12_W,Activity-Context N-Grams PPMI w_3,0.0882,0.3552,0.2696,0.6516
-BPIC12_W,Activity-Context N-Grams PPMI w_5,0.0,0.0019,0.0,0.0014
-BPIC12_W,Activity-Context N-Grams PPMI w_9,0.0,0.0553,0.0088,0.0431
-BPIC12_W,Activity-Context N-Grams w_3,0.0807,0.13,0.0062,0.5929
-BPIC12_W,Activity-Context N-Grams w_5,0.0,0.0015,0.0,0.0635
-BPIC12_W,Activity-Context N-Grams w_9,0.0,0.0398,0.0,0.1224
-BPIC12_W,Bose 2009 Substitution Scores w_3,0.7057,0.1935,0.1614,0.5141
-BPIC12_W,Bose 2009 Substitution Scores w_5,0.4445,0.0251,0.0,0.3007
-BPIC12_W,Bose 2009 Substitution Scores w_9,0.5471,0.0707,0.0223,0.4122
-BPIC12_W,Chiorrini 2022 Embedding Process Structure,0.9512,0.6114,0.6623,0.8396
-BPIC12_W,De Koninck 2018 act2vec CBOW w_3,0.3534,0.1286,0.1135,0.3334
-BPIC12_W,De Koninck 2018 act2vec CBOW w_5,0.3356,0.121,0.1171,0.3044
-BPIC12_W,De Koninck 2018 act2vec CBOW w_9,0.3253,0.13,0.1337,0.3061
-BPIC12_W,De Koninck 2018 act2vec skip-gram w_3,0.3371,0.1485,0.1306,0.4093
-BPIC12_W,De Koninck 2018 act2vec skip-gram w_5,0.3338,0.1466,0.145,0.4039
-BPIC12_W,De Koninck 2018 act2vec skip-gram w_9,0.3238,0.1548,0.1681,0.3927
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8111,0.6486,0.7079,0.8545
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.5637,0.5154,0.3966,0.8389
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.5333,0.4787,0.4089,0.746
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.7861,0.5684,0.6179,0.8218
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.1953,0.1429,0.0643,0.6153
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.1202,0.1101,0.0263,0.5752
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.7308,0.5389,0.517,0.8115
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.1491,0.0698,0.0296,0.5073
+BPIC12_W,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.0845,0.0627,0.0024,0.5054
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.811,0.6485,0.7079,0.8542
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.54,0.5409,0.4557,0.8251
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.4367,0.2639,0.1897,0.4711
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.786,0.5675,0.6165,0.8213
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.1138,0.0932,0.0058,0.5755
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.0119,0.1572,0.144,0.22
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram w_3,0.7287,0.5349,0.5141,0.8066
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram w_5,0.1119,0.1039,0.0751,0.4783
+BPIC12_W,Activity-Activitiy Co Occurrence N-Gram w_9,0.0089,0.083,0.0098,0.4881
+BPIC12_W,Activity-Context Bag Of Words PMI w_3,0.3763,0.481,0.4647,0.7144
+BPIC12_W,Activity-Context Bag Of Words PMI w_5,0.1249,0.0594,0.0419,0.1592
+BPIC12_W,Activity-Context Bag Of Words PMI w_9,0.0824,0.0779,0.0217,0.1695
+BPIC12_W,Activity-Context Bag Of Words PPMI w_3,0.1014,0.3927,0.3041,0.6562
+BPIC12_W,Activity-Context Bag Of Words PPMI w_5,0.0,0.0171,0.0,0.0
+BPIC12_W,Activity-Context Bag Of Words PPMI w_9,0.0,0.0327,0.0024,0.0012
+BPIC12_W,Activity-Context Bag Of Words w_3,0.069,0.1388,0.01,0.5825
+BPIC12_W,Activity-Context Bag Of Words w_5,0.0,0.0071,0.0,0.0476
+BPIC12_W,Activity-Context Bag Of Words w_9,0.0,0.0242,0.0024,0.0787
+BPIC12_W,Activity-Context N-Grams PMI w_3,0.3465,0.4646,0.4387,0.7019
+BPIC12_W,Activity-Context N-Grams PMI w_5,0.1115,0.0528,0.0422,0.1441
+BPIC12_W,Activity-Context N-Grams PMI w_9,0.0315,0.1689,0.1076,0.1728
+BPIC12_W,Activity-Context N-Grams PPMI w_3,0.0837,0.351,0.2473,0.6385
+BPIC12_W,Activity-Context N-Grams PPMI w_5,0.0,0.0112,0.0,0.0022
+BPIC12_W,Activity-Context N-Grams PPMI w_9,0.0,0.1059,0.0251,0.0385
+BPIC12_W,Activity-Context N-Grams w_3,0.0736,0.1338,0.0074,0.5796
+BPIC12_W,Activity-Context N-Grams w_5,0.0,0.0101,0.0,0.0582
+BPIC12_W,Activity-Context N-Grams w_9,0.0,0.0826,0.0098,0.1096
+BPIC12_W,Bose 2009 Substitution Scores w_3,0.7012,0.1719,0.1322,0.503
+BPIC12_W,Bose 2009 Substitution Scores w_5,0.4551,0.0262,0.0,0.3003
+BPIC12_W,Bose 2009 Substitution Scores w_9,0.5579,0.0704,0.0205,0.4142
+BPIC12_W,Chiorrini 2022 Embedding Process Structure,0.953,0.598,0.639,0.8315
+BPIC12_W,De Koninck 2018 act2vec CBOW w_3,0.3516,0.1255,0.1218,0.3378
+BPIC12_W,De Koninck 2018 act2vec CBOW w_5,0.3317,0.1239,0.1239,0.3073
+BPIC12_W,De Koninck 2018 act2vec CBOW w_9,0.3203,0.1245,0.1188,0.3014
+BPIC12_W,De Koninck 2018 act2vec skip-gram w_3,0.3408,0.147,0.1244,0.4082
+BPIC12_W,De Koninck 2018 act2vec skip-gram w_5,0.3314,0.1435,0.1447,0.3945
+BPIC12_W,De Koninck 2018 act2vec skip-gram w_9,0.3174,0.1349,0.1368,0.3785
 BPIC12_W,Gamallo Fernandez 2023 Context Based w_3,0.3644,0.1405,0.1336,0.4969
 BPIC12_W,Unit Distance,0.0,0.1136,0.1073,0.0
 BPIC12_W_Complete,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8179,0.71,0.6931,0.8782
@@ -285,100 +285,100 @@ BPIC12_W_Complete,De Koninck 2018 act2vec skip-gram w_5,0.2234,0.0908,0.0464,0.3
 BPIC12_W_Complete,De Koninck 2018 act2vec skip-gram w_9,0.2151,0.0873,0.0536,0.3056
 BPIC12_W_Complete,Gamallo Fernandez 2023 Context Based w_3,0.2908,0.1118,0.0716,0.4627
 BPIC12_W_Complete,Unit Distance,0.0,0.1587,0.1268,0.0
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8527,0.6503,0.7661,0.8276
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.7579,0.4894,0.5308,0.7146
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.7351,0.4564,0.513,0.6911
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8527,0.6503,0.7661,0.8276
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.7578,0.4888,0.5308,0.7141
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.7241,0.4589,0.5213,0.6897
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9009,0.7584,0.8327,0.8726
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.721,0.5092,0.5521,0.7117
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.691,0.4756,0.4765,0.7208
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9051,0.7264,0.83,0.8701
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.8192,0.6379,0.6836,0.8113
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.8015,0.5728,0.6283,0.7783
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.8902,0.7034,0.8102,0.8568
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.7587,0.581,0.6235,0.7766
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.7204,0.5429,0.5978,0.7524
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram w_3,0.9199,0.8048,0.8771,0.8925
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram w_5,0.7464,0.5871,0.5669,0.8242
-BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram w_9,0.6192,0.618,0.5639,0.8053
-BPIC13_closed_problems,Activity-Context Bag Of Words PMI w_3,0.616,0.6367,0.712,0.8655
-BPIC13_closed_problems,Activity-Context Bag Of Words PMI w_5,0.2684,0.3704,0.3513,0.6762
-BPIC13_closed_problems,Activity-Context Bag Of Words PMI w_9,0.121,0.3348,0.3139,0.605
-BPIC13_closed_problems,Activity-Context Bag Of Words PPMI w_3,0.387,0.5567,0.5992,0.8112
-BPIC13_closed_problems,Activity-Context Bag Of Words PPMI w_5,0.1227,0.2825,0.2759,0.5623
-BPIC13_closed_problems,Activity-Context Bag Of Words PPMI w_9,0.0598,0.3156,0.2977,0.5598
-BPIC13_closed_problems,Activity-Context Bag Of Words w_3,0.7504,0.5903,0.5927,0.8184
-BPIC13_closed_problems,Activity-Context Bag Of Words w_5,0.4721,0.6965,0.6927,0.7589
-BPIC13_closed_problems,Activity-Context Bag Of Words w_9,0.4799,0.7186,0.722,0.7614
-BPIC13_closed_problems,Activity-Context N-Grams PMI w_3,0.5478,0.6007,0.6622,0.8542
-BPIC13_closed_problems,Activity-Context N-Grams PMI w_5,0.205,0.4434,0.4388,0.7142
-BPIC13_closed_problems,Activity-Context N-Grams PMI w_9,0.067,0.5408,0.5209,0.7053
-BPIC13_closed_problems,Activity-Context N-Grams PPMI w_3,0.3664,0.5532,0.6079,0.8161
-BPIC13_closed_problems,Activity-Context N-Grams PPMI w_5,0.1012,0.4137,0.4197,0.6577
-BPIC13_closed_problems,Activity-Context N-Grams PPMI w_9,0.0452,0.5287,0.5131,0.6845
-BPIC13_closed_problems,Activity-Context N-Grams w_3,0.7589,0.6291,0.649,0.8289
-BPIC13_closed_problems,Activity-Context N-Grams w_5,0.499,0.717,0.7197,0.7647
-BPIC13_closed_problems,Activity-Context N-Grams w_9,0.5102,0.7272,0.7235,0.7641
-BPIC13_closed_problems,Bose 2009 Substitution Scores w_3,0.8112,0.5076,0.4471,0.8161
-BPIC13_closed_problems,Bose 2009 Substitution Scores w_5,0.7659,0.5551,0.4843,0.753
-BPIC13_closed_problems,Bose 2009 Substitution Scores w_9,0.8295,0.5701,0.5081,0.7659
-BPIC13_closed_problems,Chiorrini 2022 Embedding Process Structure,0.8638,0.4466,0.4773,0.744
-BPIC13_closed_problems,De Koninck 2018 act2vec CBOW w_3,0.4143,0.2152,0.2502,0.4345
-BPIC13_closed_problems,De Koninck 2018 act2vec CBOW w_5,0.419,0.2212,0.2507,0.4355
-BPIC13_closed_problems,De Koninck 2018 act2vec CBOW w_9,0.4181,0.2266,0.2647,0.4425
-BPIC13_closed_problems,De Koninck 2018 act2vec skip-gram w_3,0.417,0.2063,0.2303,0.5146
-BPIC13_closed_problems,De Koninck 2018 act2vec skip-gram w_5,0.4247,0.2198,0.2445,0.5202
-BPIC13_closed_problems,De Koninck 2018 act2vec skip-gram w_9,0.4218,0.2057,0.2291,0.5179
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8657,0.6665,0.7824,0.8386
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.753,0.4858,0.5227,0.7088
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.7327,0.471,0.5155,0.6924
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8657,0.6665,0.7824,0.8386
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.753,0.4852,0.5227,0.7083
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.7222,0.4736,0.5248,0.6904
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.913,0.7777,0.8565,0.8883
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7245,0.5351,0.569,0.7216
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.6865,0.4837,0.4619,0.7233
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9144,0.747,0.8473,0.8826
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.819,0.6458,0.6859,0.8102
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.8103,0.6118,0.6576,0.7779
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9,0.7268,0.8279,0.8696
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.7532,0.578,0.6146,0.7713
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.7242,0.5765,0.6244,0.7508
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram w_3,0.9317,0.8299,0.9008,0.9093
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram w_5,0.7503,0.589,0.5693,0.8262
+BPIC13_closed_problems,Activity-Activitiy Co Occurrence N-Gram w_9,0.6149,0.6018,0.5461,0.7876
+BPIC13_closed_problems,Activity-Context Bag Of Words PMI w_3,0.6241,0.6648,0.7386,0.8716
+BPIC13_closed_problems,Activity-Context Bag Of Words PMI w_5,0.2775,0.3991,0.3723,0.6865
+BPIC13_closed_problems,Activity-Context Bag Of Words PMI w_9,0.121,0.3535,0.3297,0.6099
+BPIC13_closed_problems,Activity-Context Bag Of Words PPMI w_3,0.4024,0.5842,0.6336,0.8277
+BPIC13_closed_problems,Activity-Context Bag Of Words PPMI w_5,0.1268,0.3023,0.2888,0.5685
+BPIC13_closed_problems,Activity-Context Bag Of Words PPMI w_9,0.0635,0.3373,0.3153,0.5693
+BPIC13_closed_problems,Activity-Context Bag Of Words w_3,0.7674,0.6379,0.6472,0.8372
+BPIC13_closed_problems,Activity-Context Bag Of Words w_5,0.4757,0.7041,0.7066,0.7642
+BPIC13_closed_problems,Activity-Context Bag Of Words w_9,0.4844,0.7353,0.7373,0.7681
+BPIC13_closed_problems,Activity-Context N-Grams PMI w_3,0.5597,0.6469,0.6996,0.8662
+BPIC13_closed_problems,Activity-Context N-Grams PMI w_5,0.2082,0.4742,0.4634,0.7247
+BPIC13_closed_problems,Activity-Context N-Grams PMI w_9,0.0669,0.5463,0.5112,0.7058
+BPIC13_closed_problems,Activity-Context N-Grams PPMI w_3,0.3856,0.592,0.6462,0.8372
+BPIC13_closed_problems,Activity-Context N-Grams PPMI w_5,0.1071,0.4503,0.4458,0.6698
+BPIC13_closed_problems,Activity-Context N-Grams PPMI w_9,0.0471,0.5323,0.499,0.6885
+BPIC13_closed_problems,Activity-Context N-Grams w_3,0.7756,0.6669,0.6972,0.847
+BPIC13_closed_problems,Activity-Context N-Grams w_5,0.5011,0.7349,0.743,0.772
+BPIC13_closed_problems,Activity-Context N-Grams w_9,0.514,0.7519,0.743,0.7716
+BPIC13_closed_problems,Bose 2009 Substitution Scores w_3,0.8176,0.5204,0.4557,0.8268
+BPIC13_closed_problems,Bose 2009 Substitution Scores w_5,0.7702,0.558,0.4774,0.7569
+BPIC13_closed_problems,Bose 2009 Substitution Scores w_9,0.847,0.5608,0.5062,0.7716
+BPIC13_closed_problems,Chiorrini 2022 Embedding Process Structure,0.8578,0.483,0.5159,0.7429
+BPIC13_closed_problems,De Koninck 2018 act2vec CBOW w_3,0.4099,0.2165,0.2446,0.431
+BPIC13_closed_problems,De Koninck 2018 act2vec CBOW w_5,0.4144,0.2202,0.2476,0.4315
+BPIC13_closed_problems,De Koninck 2018 act2vec CBOW w_9,0.411,0.2127,0.2437,0.4329
+BPIC13_closed_problems,De Koninck 2018 act2vec skip-gram w_3,0.4107,0.2088,0.2306,0.5117
+BPIC13_closed_problems,De Koninck 2018 act2vec skip-gram w_5,0.4208,0.2065,0.2309,0.5173
+BPIC13_closed_problems,De Koninck 2018 act2vec skip-gram w_9,0.4101,0.1999,0.2255,0.5141
 BPIC13_closed_problems,Gamallo Fernandez 2023 Context Based w_3,0.2668,0.0935,0.078,0.4225
 BPIC13_closed_problems,Unit Distance,0.0,0.1026,0.0988,0.0
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.6348,0.4933,0.4762,0.6139
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.5834,0.3965,0.4166,0.5892
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.4961,0.3177,0.3101,0.497
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.6349,0.4933,0.4762,0.6139
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.5833,0.3754,0.4011,0.5426
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.4953,0.2725,0.2502,0.425
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.6814,0.4822,0.4913,0.6226
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.6183,0.4167,0.4058,0.5747
-BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.4259,0.2545,0.2429,0.4028
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.6027,0.4234,0.4274,0.5231
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.4903,0.3264,0.3191,0.4733
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.5454,0.4623,0.4624,0.607
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.6095,0.4259,0.4264,0.5244
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.5033,0.2939,0.3036,0.4368
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.5355,0.4045,0.3738,0.5849
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram w_3,0.6008,0.4304,0.423,0.5402
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram w_5,0.4662,0.3248,0.2752,0.4518
-BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram w_9,0.3746,0.3809,0.2983,0.5124
-BPIC13_incidents,Activity-Context Bag Of Words PMI w_3,0.6778,0.8816,0.9146,0.9049
-BPIC13_incidents,Activity-Context Bag Of Words PMI w_5,0.4417,0.7139,0.6733,0.8281
-BPIC13_incidents,Activity-Context Bag Of Words PMI w_9,0.3283,0.6174,0.6038,0.7243
-BPIC13_incidents,Activity-Context Bag Of Words PPMI w_3,0.2044,0.5118,0.4755,0.5898
-BPIC13_incidents,Activity-Context Bag Of Words PPMI w_5,0.1278,0.3365,0.3229,0.5152
-BPIC13_incidents,Activity-Context Bag Of Words PPMI w_9,0.1277,0.3721,0.331,0.51
-BPIC13_incidents,Activity-Context Bag Of Words w_3,0.3968,0.4225,0.4337,0.513
-BPIC13_incidents,Activity-Context Bag Of Words w_5,0.1557,0.278,0.1552,0.49
-BPIC13_incidents,Activity-Context Bag Of Words w_9,0.1316,0.4174,0.369,0.5601
-BPIC13_incidents,Activity-Context N-Grams PMI w_3,0.4898,0.8071,0.8502,0.8518
-BPIC13_incidents,Activity-Context N-Grams PMI w_5,0.2721,0.6233,0.6294,0.7628
-BPIC13_incidents,Activity-Context N-Grams PMI w_9,0.1726,0.5326,0.4979,0.6927
-BPIC13_incidents,Activity-Context N-Grams PPMI w_3,0.2332,0.5112,0.4992,0.6811
-BPIC13_incidents,Activity-Context N-Grams PPMI w_5,0.1188,0.2965,0.2575,0.5285
-BPIC13_incidents,Activity-Context N-Grams PPMI w_9,0.0992,0.3503,0.2935,0.5521
-BPIC13_incidents,Activity-Context N-Grams w_3,0.4016,0.4938,0.4389,0.6642
-BPIC13_incidents,Activity-Context N-Grams w_5,0.2021,0.5503,0.527,0.6392
-BPIC13_incidents,Activity-Context N-Grams w_9,0.1943,0.6693,0.6541,0.7356
-BPIC13_incidents,Bose 2009 Substitution Scores w_3,0.6413,0.4378,0.3667,0.6177
-BPIC13_incidents,Bose 2009 Substitution Scores w_5,0.6139,0.3217,0.2396,0.502
-BPIC13_incidents,Bose 2009 Substitution Scores w_9,0.6295,0.4791,0.371,0.6523
-BPIC13_incidents,Chiorrini 2022 Embedding Process Structure,0.9378,0.6485,0.6746,0.7723
-BPIC13_incidents,De Koninck 2018 act2vec CBOW w_3,0.4567,0.3236,0.2501,0.5123
-BPIC13_incidents,De Koninck 2018 act2vec CBOW w_5,0.45,0.3215,0.237,0.5153
-BPIC13_incidents,De Koninck 2018 act2vec CBOW w_9,0.4582,0.3528,0.2796,0.5377
-BPIC13_incidents,De Koninck 2018 act2vec skip-gram w_3,0.3842,0.2969,0.1952,0.5353
-BPIC13_incidents,De Koninck 2018 act2vec skip-gram w_5,0.3734,0.33,0.26,0.53
-BPIC13_incidents,De Koninck 2018 act2vec skip-gram w_9,0.3834,0.3343,0.2454,0.5556
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.6319,0.4855,0.4587,0.61
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.5774,0.3879,0.3998,0.5826
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.4845,0.3168,0.3097,0.498
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.632,0.4855,0.4587,0.61
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.5759,0.3628,0.3842,0.532
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.4822,0.2645,0.2435,0.4197
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.6717,0.466,0.4726,0.6106
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.61,0.4,0.3871,0.5611
+BPIC13_incidents,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.424,0.2535,0.2377,0.4022
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.5919,0.4081,0.4066,0.5142
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.479,0.3291,0.3239,0.4758
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.5374,0.4605,0.4584,0.6071
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.5995,0.4121,0.4056,0.5157
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.492,0.2903,0.3046,0.4336
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.5275,0.3971,0.3636,0.5794
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram w_3,0.5856,0.4157,0.4053,0.5298
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram w_5,0.454,0.3218,0.2794,0.4459
+BPIC13_incidents,Activity-Activitiy Co Occurrence N-Gram w_9,0.364,0.3738,0.3008,0.5064
+BPIC13_incidents,Activity-Context Bag Of Words PMI w_3,0.6743,0.8653,0.9146,0.9038
+BPIC13_incidents,Activity-Context Bag Of Words PMI w_5,0.435,0.6918,0.6624,0.8225
+BPIC13_incidents,Activity-Context Bag Of Words PMI w_9,0.3239,0.5924,0.5799,0.7141
+BPIC13_incidents,Activity-Context Bag Of Words PPMI w_3,0.2048,0.4968,0.463,0.5805
+BPIC13_incidents,Activity-Context Bag Of Words PPMI w_5,0.1288,0.3081,0.3167,0.5034
+BPIC13_incidents,Activity-Context Bag Of Words PPMI w_9,0.1276,0.3481,0.3284,0.4986
+BPIC13_incidents,Activity-Context Bag Of Words w_3,0.3846,0.4081,0.4212,0.5055
+BPIC13_incidents,Activity-Context Bag Of Words w_5,0.1533,0.2632,0.1552,0.4774
+BPIC13_incidents,Activity-Context Bag Of Words w_9,0.1305,0.3977,0.3591,0.5472
+BPIC13_incidents,Activity-Context N-Grams PMI w_3,0.484,0.798,0.8434,0.8492
+BPIC13_incidents,Activity-Context N-Grams PMI w_5,0.2703,0.6053,0.6155,0.7537
+BPIC13_incidents,Activity-Context N-Grams PMI w_9,0.1714,0.5014,0.4796,0.6794
+BPIC13_incidents,Activity-Context N-Grams PPMI w_3,0.233,0.497,0.4848,0.6722
+BPIC13_incidents,Activity-Context N-Grams PPMI w_5,0.1189,0.2841,0.2494,0.5186
+BPIC13_incidents,Activity-Context N-Grams PPMI w_9,0.0999,0.3273,0.2722,0.5368
+BPIC13_incidents,Activity-Context N-Grams w_3,0.3893,0.4746,0.4212,0.6543
+BPIC13_incidents,Activity-Context N-Grams w_5,0.1973,0.5431,0.5312,0.6322
+BPIC13_incidents,Activity-Context N-Grams w_9,0.1906,0.6487,0.6395,0.7276
+BPIC13_incidents,Bose 2009 Substitution Scores w_3,0.6336,0.4203,0.349,0.6065
+BPIC13_incidents,Bose 2009 Substitution Scores w_5,0.6093,0.3091,0.2346,0.4921
+BPIC13_incidents,Bose 2009 Substitution Scores w_9,0.6282,0.4702,0.3636,0.646
+BPIC13_incidents,Chiorrini 2022 Embedding Process Structure,0.923,0.6241,0.691,0.7608
+BPIC13_incidents,De Koninck 2018 act2vec CBOW w_3,0.4603,0.3273,0.246,0.5141
+BPIC13_incidents,De Koninck 2018 act2vec CBOW w_5,0.4507,0.3198,0.2302,0.5192
+BPIC13_incidents,De Koninck 2018 act2vec CBOW w_9,0.4614,0.3608,0.2838,0.5436
+BPIC13_incidents,De Koninck 2018 act2vec skip-gram w_3,0.3836,0.2902,0.1763,0.5332
+BPIC13_incidents,De Koninck 2018 act2vec skip-gram w_5,0.3733,0.3225,0.2475,0.5271
+BPIC13_incidents,De Koninck 2018 act2vec skip-gram w_9,0.3832,0.3391,0.2401,0.5599
 BPIC13_incidents,Gamallo Fernandez 2023 Context Based w_3,0.2321,0.3009,0.2782,0.547
 BPIC13_incidents,Unit Distance,0.0,0.2103,0.1094,0.0
 BPIC13_open_problems,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.6899,0.6558,0.6361,0.6959
@@ -420,7 +420,7 @@ BPIC13_open_problems,Activity-Context N-Grams w_9,0.5614,0.8736,0.8951,0.9226
 BPIC13_open_problems,Bose 2009 Substitution Scores w_3,0.512,0.7674,0.7465,0.863
 BPIC13_open_problems,Bose 2009 Substitution Scores w_5,0.5034,0.8343,0.8266,0.9127
 BPIC13_open_problems,Bose 2009 Substitution Scores w_9,0.5432,0.8403,0.8183,0.9065
-BPIC13_open_problems,Chiorrini 2022 Embedding Process Structure,0.8629,0.6979,0.7505,0.7853
+BPIC13_open_problems,Chiorrini 2022 Embedding Process Structure,0.8528,0.7405,0.7829,0.7695
 BPIC13_open_problems,De Koninck 2018 act2vec CBOW w_3,0.336,0.3116,0.2924,0.3591
 BPIC13_open_problems,De Koninck 2018 act2vec CBOW w_5,0.3544,0.337,0.3148,0.3685
 BPIC13_open_problems,De Koninck 2018 act2vec CBOW w_9,0.3413,0.3164,0.3021,0.3642
@@ -810,388 +810,388 @@ BPIC19,De Koninck 2018 act2vec skip-gram w_3,0.8851,0.7942,0.816,0.9471
 BPIC19,De Koninck 2018 act2vec skip-gram w_5,0.881,0.7655,0.7823,0.9436
 BPIC19,De Koninck 2018 act2vec skip-gram w_9,0.8737,0.7378,0.7596,0.933
 BPIC19,Unit Distance,0.0206,0.0552,0.0823,0.0
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9861,0.8702,0.886,0.8241
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9863,0.8384,0.855,0.821
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.971,0.8466,0.8686,0.8218
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9857,0.8717,0.8876,0.8242
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9865,0.8378,0.8607,0.8213
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.983,0.8672,0.8781,0.8236
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9511,0.8439,0.8841,0.8189
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.9392,0.8084,0.8262,0.8107
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.9238,0.8204,0.83,0.8189
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9917,0.872,0.8895,0.8241
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9929,0.8996,0.9023,0.826
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.9903,0.8572,0.8599,0.8234
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9917,0.8722,0.8895,0.8241
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.9929,0.8996,0.9023,0.826
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.9903,0.8572,0.8599,0.8234
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram w_3,0.9705,0.8651,0.8859,0.8208
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram w_5,0.9538,0.8441,0.8596,0.82
-BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram w_9,0.9329,0.8233,0.8253,0.8204
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PMI w_3,0.856,0.838,0.8556,0.8213
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PMI w_5,0.7089,0.8476,0.8531,0.808
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PMI w_9,0.4933,0.8767,0.8775,0.8178
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PPMI w_3,0.8038,0.8393,0.8578,0.8209
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PPMI w_5,0.6736,0.8651,0.8651,0.8206
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PPMI w_9,0.472,0.8879,0.8873,0.8222
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words w_3,0.9424,0.8297,0.8454,0.8211
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words w_5,0.8826,0.8381,0.8394,0.8213
-BPIC20_DomesticDeclarations,Activity-Context Bag Of Words w_9,0.8181,0.8593,0.853,0.8196
-BPIC20_DomesticDeclarations,Activity-Context N-Grams PMI w_3,0.8171,0.8736,0.8804,0.8241
-BPIC20_DomesticDeclarations,Activity-Context N-Grams PMI w_5,0.6569,0.8461,0.8509,0.8144
-BPIC20_DomesticDeclarations,Activity-Context N-Grams PMI w_9,0.46,0.8817,0.8872,0.8184
-BPIC20_DomesticDeclarations,Activity-Context N-Grams PPMI w_3,0.8087,0.8757,0.8811,0.8242
-BPIC20_DomesticDeclarations,Activity-Context N-Grams PPMI w_5,0.652,0.8588,0.8618,0.8229
-BPIC20_DomesticDeclarations,Activity-Context N-Grams PPMI w_9,0.4646,0.8928,0.897,0.8226
-BPIC20_DomesticDeclarations,Activity-Context N-Grams w_3,0.9424,0.842,0.8521,0.8221
-BPIC20_DomesticDeclarations,Activity-Context N-Grams w_5,0.8824,0.8455,0.8522,0.8219
-BPIC20_DomesticDeclarations,Activity-Context N-Grams w_9,0.8198,0.8749,0.8754,0.8209
-BPIC20_DomesticDeclarations,Bose 2009 Substitution Scores w_3,0.8789,0.7576,0.6987,0.8135
-BPIC20_DomesticDeclarations,Bose 2009 Substitution Scores w_5,0.8586,0.7213,0.6429,0.8092
-BPIC20_DomesticDeclarations,Bose 2009 Substitution Scores w_9,0.8646,0.7478,0.6858,0.8086
-BPIC20_DomesticDeclarations,Chiorrini 2022 Embedding Process Structure,0.9152,0.4653,0.5119,0.6567
-BPIC20_DomesticDeclarations,De Koninck 2018 act2vec CBOW w_3,0.86,0.6755,0.6693,0.7829
-BPIC20_DomesticDeclarations,De Koninck 2018 act2vec CBOW w_5,0.8541,0.6698,0.6716,0.7809
-BPIC20_DomesticDeclarations,De Koninck 2018 act2vec CBOW w_9,0.8489,0.6551,0.6639,0.7793
-BPIC20_DomesticDeclarations,De Koninck 2018 act2vec skip-gram w_3,0.7826,0.5879,0.5855,0.7481
-BPIC20_DomesticDeclarations,De Koninck 2018 act2vec skip-gram w_5,0.7738,0.5778,0.5747,0.7449
-BPIC20_DomesticDeclarations,De Koninck 2018 act2vec skip-gram w_9,0.7678,0.5604,0.5551,0.7389
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9852,0.8845,0.8982,0.8244
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9865,0.854,0.8651,0.8214
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.9682,0.8748,0.8935,0.8233
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9856,0.8847,0.8989,0.8244
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9873,0.8507,0.8743,0.822
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.9824,0.8894,0.9,0.8244
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9426,0.8351,0.8826,0.8168
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.9368,0.8145,0.8375,0.8094
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.9261,0.8356,0.8499,0.8192
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9925,0.8871,0.9017,0.8244
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9937,0.913,0.9165,0.8263
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.9901,0.8909,0.8939,0.8247
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9925,0.8871,0.9017,0.8244
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.9935,0.913,0.9165,0.8263
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.9901,0.891,0.8939,0.8247
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram w_3,0.9667,0.864,0.8883,0.8195
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram w_5,0.9547,0.8521,0.8721,0.8195
+BPIC20_DomesticDeclarations,Activity-Activitiy Co Occurrence N-Gram w_9,0.9367,0.8397,0.8432,0.8208
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PMI w_3,0.851,0.8541,0.8715,0.8218
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PMI w_5,0.7136,0.8639,0.8687,0.8143
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PMI w_9,0.5002,0.8863,0.8919,0.8176
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PPMI w_3,0.7936,0.8523,0.8704,0.8214
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PPMI w_5,0.6748,0.8727,0.877,0.8195
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words PPMI w_9,0.4797,0.8948,0.8983,0.8214
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words w_3,0.9398,0.8515,0.8627,0.8218
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words w_5,0.8937,0.8571,0.8576,0.8218
+BPIC20_DomesticDeclarations,Activity-Context Bag Of Words w_9,0.8309,0.8766,0.8752,0.8195
+BPIC20_DomesticDeclarations,Activity-Context N-Grams PMI w_3,0.8032,0.8897,0.8927,0.8243
+BPIC20_DomesticDeclarations,Activity-Context N-Grams PMI w_5,0.6591,0.8657,0.8659,0.8188
+BPIC20_DomesticDeclarations,Activity-Context N-Grams PMI w_9,0.4681,0.8917,0.8971,0.818
+BPIC20_DomesticDeclarations,Activity-Context N-Grams PPMI w_3,0.7946,0.8896,0.8927,0.8243
+BPIC20_DomesticDeclarations,Activity-Context N-Grams PPMI w_5,0.6546,0.8734,0.8725,0.8229
+BPIC20_DomesticDeclarations,Activity-Context N-Grams PPMI w_9,0.4725,0.9001,0.9047,0.8218
+BPIC20_DomesticDeclarations,Activity-Context N-Grams w_3,0.9398,0.86,0.8676,0.8226
+BPIC20_DomesticDeclarations,Activity-Context N-Grams w_5,0.8935,0.8645,0.8661,0.8223
+BPIC20_DomesticDeclarations,Activity-Context N-Grams w_9,0.8325,0.8887,0.8888,0.8205
+BPIC20_DomesticDeclarations,Bose 2009 Substitution Scores w_3,0.8784,0.777,0.696,0.8148
+BPIC20_DomesticDeclarations,Bose 2009 Substitution Scores w_5,0.8598,0.7473,0.6624,0.8116
+BPIC20_DomesticDeclarations,Bose 2009 Substitution Scores w_9,0.8635,0.7671,0.6939,0.8097
+BPIC20_DomesticDeclarations,Chiorrini 2022 Embedding Process Structure,0.9162,0.4909,0.5517,0.6612
+BPIC20_DomesticDeclarations,De Koninck 2018 act2vec CBOW w_3,0.8544,0.6781,0.6708,0.7791
+BPIC20_DomesticDeclarations,De Koninck 2018 act2vec CBOW w_5,0.8474,0.6726,0.6681,0.7755
+BPIC20_DomesticDeclarations,De Koninck 2018 act2vec CBOW w_9,0.8424,0.6525,0.652,0.7735
+BPIC20_DomesticDeclarations,De Koninck 2018 act2vec skip-gram w_3,0.7765,0.5965,0.592,0.743
+BPIC20_DomesticDeclarations,De Koninck 2018 act2vec skip-gram w_5,0.7674,0.5761,0.574,0.7369
+BPIC20_DomesticDeclarations,De Koninck 2018 act2vec skip-gram w_9,0.7617,0.5639,0.5678,0.7332
 BPIC20_DomesticDeclarations,Gamallo Fernandez 2023 Context Based w_3,0.458,0.0218,0.0168,0.3316
 BPIC20_DomesticDeclarations,Unit Distance,0.1724,0.0539,0.0227,0.0
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9591,0.8817,0.9148,0.9676
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9569,0.9097,0.9244,0.9563
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.9483,0.9264,0.9423,0.9463
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9521,0.8787,0.9109,0.9667
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9544,0.9166,0.934,0.9562
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.9421,0.9074,0.9304,0.9452
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9009,0.8128,0.8866,0.9493
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.8914,0.8513,0.8716,0.9411
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.8536,0.8992,0.9045,0.9438
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.95,0.9213,0.9412,0.9691
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9642,0.9174,0.9318,0.9551
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.967,0.9323,0.9397,0.9435
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9505,0.9041,0.9381,0.9684
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.9633,0.9258,0.9368,0.9546
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.9469,0.9301,0.937,0.9422
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram w_3,0.8732,0.8347,0.8734,0.9485
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram w_5,0.9128,0.8886,0.9063,0.9509
-BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram w_9,0.8327,0.9156,0.9215,0.9429
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PMI w_3,0.7751,0.941,0.9615,0.9658
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PMI w_5,0.5769,0.9303,0.9378,0.9506
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PMI w_9,0.3582,0.9373,0.9521,0.9343
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PPMI w_3,0.7295,0.9349,0.9579,0.9658
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PPMI w_5,0.5534,0.93,0.9371,0.9503
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PPMI w_9,0.3536,0.9373,0.9521,0.9343
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words w_3,0.9267,0.9063,0.914,0.9663
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words w_5,0.8728,0.9141,0.9269,0.9503
-BPIC20_InternationalDeclarations,Activity-Context Bag Of Words w_9,0.719,0.9267,0.9379,0.9338
-BPIC20_InternationalDeclarations,Activity-Context N-Grams PMI w_3,0.7529,0.9426,0.9627,0.9663
-BPIC20_InternationalDeclarations,Activity-Context N-Grams PMI w_5,0.5253,0.9337,0.9448,0.9508
-BPIC20_InternationalDeclarations,Activity-Context N-Grams PMI w_9,0.3172,0.943,0.9579,0.934
-BPIC20_InternationalDeclarations,Activity-Context N-Grams PPMI w_3,0.7102,0.9395,0.9574,0.9676
-BPIC20_InternationalDeclarations,Activity-Context N-Grams PPMI w_5,0.5075,0.9336,0.944,0.9506
-BPIC20_InternationalDeclarations,Activity-Context N-Grams PPMI w_9,0.3151,0.943,0.9579,0.934
-BPIC20_InternationalDeclarations,Activity-Context N-Grams w_3,0.9267,0.9247,0.9279,0.968
-BPIC20_InternationalDeclarations,Activity-Context N-Grams w_5,0.8703,0.9179,0.93,0.9507
-BPIC20_InternationalDeclarations,Activity-Context N-Grams w_9,0.7078,0.9326,0.9456,0.9336
-BPIC20_InternationalDeclarations,Bose 2009 Substitution Scores w_3,0.7441,0.8686,0.7922,0.9653
-BPIC20_InternationalDeclarations,Bose 2009 Substitution Scores w_5,0.8152,0.8597,0.7986,0.949
-BPIC20_InternationalDeclarations,Bose 2009 Substitution Scores w_9,0.799,0.8972,0.8901,0.9365
-BPIC20_InternationalDeclarations,Chiorrini 2022 Embedding Process Structure,0.9004,0.5135,0.5953,0.8295
-BPIC20_InternationalDeclarations,De Koninck 2018 act2vec CBOW w_3,0.9652,0.9563,0.9727,0.969
-BPIC20_InternationalDeclarations,De Koninck 2018 act2vec CBOW w_5,0.9651,0.9532,0.9699,0.9675
-BPIC20_InternationalDeclarations,De Koninck 2018 act2vec CBOW w_9,0.9639,0.9477,0.9685,0.9674
-BPIC20_InternationalDeclarations,De Koninck 2018 act2vec skip-gram w_3,0.9181,0.8917,0.9305,0.9575
-BPIC20_InternationalDeclarations,De Koninck 2018 act2vec skip-gram w_5,0.9038,0.8648,0.9148,0.9521
-BPIC20_InternationalDeclarations,De Koninck 2018 act2vec skip-gram w_9,0.8944,0.8403,0.8891,0.949
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9608,0.8876,0.9117,0.9671
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9563,0.9103,0.9151,0.9493
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.9481,0.9202,0.9337,0.9426
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9549,0.8865,0.9131,0.9666
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9514,0.9121,0.9209,0.9491
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.9381,0.9051,0.9183,0.9415
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9061,0.8096,0.8691,0.9511
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.8968,0.8528,0.8629,0.9395
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.8608,0.8989,0.8954,0.9413
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9514,0.9161,0.9347,0.9686
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9648,0.9178,0.9249,0.9491
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.965,0.9217,0.9285,0.9398
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9532,0.904,0.9349,0.968
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.9587,0.9233,0.9264,0.9491
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.9416,0.9167,0.9225,0.9352
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram w_3,0.8853,0.8414,0.8741,0.9533
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram w_5,0.9138,0.8821,0.8896,0.945
+BPIC20_InternationalDeclarations,Activity-Activitiy Co Occurrence N-Gram w_9,0.8471,0.9122,0.912,0.941
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PMI w_3,0.7789,0.94,0.9573,0.9659
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PMI w_5,0.5838,0.9164,0.9245,0.9458
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PMI w_9,0.3641,0.9293,0.9411,0.9345
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PPMI w_3,0.7347,0.9345,0.9523,0.9667
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PPMI w_5,0.5613,0.9151,0.923,0.9456
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words PPMI w_9,0.36,0.9293,0.9411,0.9345
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words w_3,0.931,0.9032,0.91,0.9655
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words w_5,0.87,0.9021,0.9063,0.9457
+BPIC20_InternationalDeclarations,Activity-Context Bag Of Words w_9,0.7316,0.9201,0.9259,0.9339
+BPIC20_InternationalDeclarations,Activity-Context N-Grams PMI w_3,0.7607,0.9448,0.9552,0.9667
+BPIC20_InternationalDeclarations,Activity-Context N-Grams PMI w_5,0.5325,0.9206,0.9281,0.9461
+BPIC20_InternationalDeclarations,Activity-Context N-Grams PMI w_9,0.3246,0.9399,0.9498,0.9342
+BPIC20_InternationalDeclarations,Activity-Context N-Grams PPMI w_3,0.7208,0.9412,0.9511,0.9679
+BPIC20_InternationalDeclarations,Activity-Context N-Grams PPMI w_5,0.5153,0.9202,0.9278,0.946
+BPIC20_InternationalDeclarations,Activity-Context N-Grams PPMI w_9,0.3226,0.9399,0.9498,0.9342
+BPIC20_InternationalDeclarations,Activity-Context N-Grams w_3,0.931,0.9219,0.9244,0.9679
+BPIC20_InternationalDeclarations,Activity-Context N-Grams w_5,0.8679,0.9037,0.9079,0.9464
+BPIC20_InternationalDeclarations,Activity-Context N-Grams w_9,0.7214,0.9297,0.9376,0.9338
+BPIC20_InternationalDeclarations,Bose 2009 Substitution Scores w_3,0.7454,0.853,0.767,0.9649
+BPIC20_InternationalDeclarations,Bose 2009 Substitution Scores w_5,0.8154,0.8344,0.7582,0.9426
+BPIC20_InternationalDeclarations,Bose 2009 Substitution Scores w_9,0.8037,0.8947,0.8869,0.935
+BPIC20_InternationalDeclarations,Chiorrini 2022 Embedding Process Structure,0.9037,0.5236,0.6153,0.8259
+BPIC20_InternationalDeclarations,De Koninck 2018 act2vec CBOW w_3,0.9632,0.9529,0.9682,0.9689
+BPIC20_InternationalDeclarations,De Koninck 2018 act2vec CBOW w_5,0.9624,0.9505,0.9663,0.9679
+BPIC20_InternationalDeclarations,De Koninck 2018 act2vec CBOW w_9,0.9617,0.9421,0.9634,0.9685
+BPIC20_InternationalDeclarations,De Koninck 2018 act2vec skip-gram w_3,0.9158,0.8873,0.9264,0.9552
+BPIC20_InternationalDeclarations,De Koninck 2018 act2vec skip-gram w_5,0.9029,0.8564,0.9061,0.9509
+BPIC20_InternationalDeclarations,De Koninck 2018 act2vec skip-gram w_9,0.8939,0.839,0.8916,0.9474
 BPIC20_InternationalDeclarations,Gamallo Fernandez 2023 Context Based w_3,0.3815,0.0103,0.0093,0.3803
 BPIC20_InternationalDeclarations,Unit Distance,0.0267,0.0389,0.0079,0.0
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9035,0.7976,0.8584,0.9303
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.8648,0.8173,0.8455,0.8848
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.8838,0.8465,0.8724,0.8624
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8871,0.7901,0.8507,0.9282
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.8341,0.81,0.8407,0.8799
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.863,0.8279,0.8563,0.858
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.7935,0.6491,0.7498,0.8962
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7744,0.7378,0.7746,0.8636
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.7752,0.8164,0.827,0.8576
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9098,0.7882,0.8336,0.9286
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.8726,0.8275,0.865,0.8759
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.9016,0.8447,0.8719,0.8515
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.8781,0.7856,0.8345,0.9264
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.8432,0.8105,0.8513,0.8692
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.8683,0.8335,0.8521,0.8473
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram w_3,0.7851,0.6763,0.7412,0.8963
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram w_5,0.7849,0.7385,0.7668,0.8594
-BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram w_9,0.7465,0.8294,0.8385,0.8516
-BPIC20_PermitLog,Activity-Context Bag Of Words PMI w_3,0.649,0.8634,0.901,0.912
-BPIC20_PermitLog,Activity-Context Bag Of Words PMI w_5,0.4047,0.8558,0.8876,0.8552
-BPIC20_PermitLog,Activity-Context Bag Of Words PMI w_9,0.2685,0.8654,0.8914,0.8481
-BPIC20_PermitLog,Activity-Context Bag Of Words PPMI w_3,0.5661,0.8609,0.8932,0.9093
-BPIC20_PermitLog,Activity-Context Bag Of Words PPMI w_5,0.3822,0.8555,0.8875,0.8539
-BPIC20_PermitLog,Activity-Context Bag Of Words PPMI w_9,0.2668,0.8654,0.8914,0.8481
-BPIC20_PermitLog,Activity-Context Bag Of Words w_3,0.8719,0.8479,0.8716,0.9083
-BPIC20_PermitLog,Activity-Context Bag Of Words w_5,0.7839,0.8207,0.8399,0.8519
-BPIC20_PermitLog,Activity-Context Bag Of Words w_9,0.6868,0.8501,0.8653,0.8474
-BPIC20_PermitLog,Activity-Context N-Grams PMI w_3,0.6222,0.8745,0.9131,0.9112
-BPIC20_PermitLog,Activity-Context N-Grams PMI w_5,0.3629,0.8539,0.8882,0.8548
-BPIC20_PermitLog,Activity-Context N-Grams PMI w_9,0.2424,0.8625,0.8923,0.8432
-BPIC20_PermitLog,Activity-Context N-Grams PPMI w_3,0.5605,0.8739,0.9097,0.9096
-BPIC20_PermitLog,Activity-Context N-Grams PPMI w_5,0.3494,0.8538,0.888,0.854
-BPIC20_PermitLog,Activity-Context N-Grams PPMI w_9,0.2405,0.8625,0.8923,0.8432
-BPIC20_PermitLog,Activity-Context N-Grams w_3,0.8722,0.8622,0.8864,0.9088
-BPIC20_PermitLog,Activity-Context N-Grams w_5,0.7834,0.8397,0.8546,0.853
-BPIC20_PermitLog,Activity-Context N-Grams w_9,0.6669,0.8525,0.8661,0.8428
-BPIC20_PermitLog,Bose 2009 Substitution Scores w_3,0.7415,0.79,0.7393,0.9086
-BPIC20_PermitLog,Bose 2009 Substitution Scores w_5,0.7711,0.7568,0.7133,0.8568
-BPIC20_PermitLog,Bose 2009 Substitution Scores w_9,0.7749,0.8084,0.7989,0.8509
-BPIC20_PermitLog,Chiorrini 2022 Embedding Process Structure,0.8188,0.2502,0.2878,0.6867
-BPIC20_PermitLog,De Koninck 2018 act2vec CBOW w_3,0.9358,0.8498,0.8912,0.938
-BPIC20_PermitLog,De Koninck 2018 act2vec CBOW w_5,0.9305,0.8365,0.8845,0.9366
-BPIC20_PermitLog,De Koninck 2018 act2vec CBOW w_9,0.926,0.829,0.8725,0.9362
-BPIC20_PermitLog,De Koninck 2018 act2vec skip-gram w_3,0.8546,0.7339,0.788,0.911
-BPIC20_PermitLog,De Koninck 2018 act2vec skip-gram w_5,0.8368,0.6852,0.7466,0.903
-BPIC20_PermitLog,De Koninck 2018 act2vec skip-gram w_9,0.8247,0.6342,0.7009,0.8944
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.8982,0.7871,0.8512,0.9348
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.867,0.8231,0.8478,0.8899
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.884,0.8408,0.8598,0.8663
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.8801,0.7804,0.8383,0.9326
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.8361,0.8229,0.8494,0.8842
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.8614,0.8315,0.8525,0.8605
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.793,0.6313,0.7346,0.9073
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7796,0.7387,0.7714,0.8696
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.764,0.8037,0.8106,0.8592
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9078,0.7598,0.8087,0.9325
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.8758,0.8281,0.8602,0.8807
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.899,0.8322,0.8544,0.8494
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.8714,0.7506,0.8149,0.9303
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.8414,0.815,0.8512,0.8731
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.864,0.8188,0.8398,0.847
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram w_3,0.7729,0.6456,0.7206,0.9035
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram w_5,0.7788,0.7302,0.7589,0.8639
+BPIC20_PermitLog,Activity-Activitiy Co Occurrence N-Gram w_9,0.737,0.8171,0.8222,0.8485
+BPIC20_PermitLog,Activity-Context Bag Of Words PMI w_3,0.6396,0.8534,0.8935,0.912
+BPIC20_PermitLog,Activity-Context Bag Of Words PMI w_5,0.4092,0.8446,0.8788,0.8579
+BPIC20_PermitLog,Activity-Context Bag Of Words PMI w_9,0.2713,0.859,0.8823,0.8485
+BPIC20_PermitLog,Activity-Context Bag Of Words PPMI w_3,0.5545,0.8542,0.8892,0.9086
+BPIC20_PermitLog,Activity-Context Bag Of Words PPMI w_5,0.3876,0.8446,0.8787,0.8561
+BPIC20_PermitLog,Activity-Context Bag Of Words PPMI w_9,0.2697,0.8588,0.8817,0.8485
+BPIC20_PermitLog,Activity-Context Bag Of Words w_3,0.8483,0.8341,0.8576,0.9076
+BPIC20_PermitLog,Activity-Context Bag Of Words w_5,0.7672,0.8068,0.8203,0.8539
+BPIC20_PermitLog,Activity-Context Bag Of Words w_9,0.6775,0.8388,0.8538,0.8474
+BPIC20_PermitLog,Activity-Context N-Grams PMI w_3,0.6186,0.8707,0.9024,0.911
+BPIC20_PermitLog,Activity-Context N-Grams PMI w_5,0.3671,0.8439,0.8743,0.8571
+BPIC20_PermitLog,Activity-Context N-Grams PMI w_9,0.2425,0.8541,0.8809,0.8425
+BPIC20_PermitLog,Activity-Context N-Grams PPMI w_3,0.5558,0.8681,0.8997,0.909
+BPIC20_PermitLog,Activity-Context N-Grams PPMI w_5,0.3538,0.8438,0.8743,0.856
+BPIC20_PermitLog,Activity-Context N-Grams PPMI w_9,0.2407,0.8541,0.8809,0.8425
+BPIC20_PermitLog,Activity-Context N-Grams w_3,0.8487,0.8519,0.8769,0.908
+BPIC20_PermitLog,Activity-Context N-Grams w_5,0.7636,0.823,0.8323,0.8546
+BPIC20_PermitLog,Activity-Context N-Grams w_9,0.6549,0.838,0.8488,0.842
+BPIC20_PermitLog,Bose 2009 Substitution Scores w_3,0.7391,0.7695,0.7154,0.9071
+BPIC20_PermitLog,Bose 2009 Substitution Scores w_5,0.7709,0.7381,0.6915,0.8583
+BPIC20_PermitLog,Bose 2009 Substitution Scores w_9,0.7757,0.7997,0.7947,0.8521
+BPIC20_PermitLog,Chiorrini 2022 Embedding Process Structure,0.7755,0.2243,0.282,0.6485
+BPIC20_PermitLog,De Koninck 2018 act2vec CBOW w_3,0.9347,0.8415,0.8748,0.9431
+BPIC20_PermitLog,De Koninck 2018 act2vec CBOW w_5,0.927,0.8324,0.8759,0.9402
+BPIC20_PermitLog,De Koninck 2018 act2vec CBOW w_9,0.9221,0.8123,0.8524,0.9381
+BPIC20_PermitLog,De Koninck 2018 act2vec skip-gram w_3,0.8459,0.7089,0.7729,0.9118
+BPIC20_PermitLog,De Koninck 2018 act2vec skip-gram w_5,0.8313,0.6641,0.7285,0.902
+BPIC20_PermitLog,De Koninck 2018 act2vec skip-gram w_9,0.819,0.6224,0.6983,0.8937
 BPIC20_PermitLog,Gamallo Fernandez 2023 Context Based w_3,0.3976,0.0126,0.0106,0.4276
 BPIC20_PermitLog,Unit Distance,0.0425,0.017,0.0198,0.0
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9253,0.9025,0.9347,0.9811
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9188,0.8444,0.8715,0.9536
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.891,0.8292,0.8583,0.885
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9042,0.8861,0.9235,0.9794
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.8841,0.8403,0.8601,0.9515
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.8355,0.8353,0.8642,0.8775
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.8168,0.7744,0.8321,0.951
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7924,0.7804,0.8118,0.9392
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.7132,0.8116,0.8297,0.8814
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.928,0.9001,0.9256,0.9783
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9275,0.8586,0.8754,0.9479
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.8941,0.8453,0.8674,0.8718
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9153,0.8941,0.9237,0.9775
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.8888,0.8598,0.8746,0.9474
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.8362,0.8496,0.8709,0.8715
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram w_3,0.825,0.8249,0.8646,0.9582
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram w_5,0.7863,0.7884,0.8154,0.9365
-BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram w_9,0.7112,0.8381,0.8566,0.8713
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PMI w_3,0.6608,0.8833,0.9059,0.9529
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PMI w_5,0.4818,0.8547,0.8818,0.902
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PMI w_9,0.3163,0.8427,0.8876,0.8509
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PPMI w_3,0.6004,0.8813,0.9047,0.9534
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PPMI w_5,0.4515,0.8564,0.8842,0.8999
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PPMI w_9,0.3115,0.8445,0.8895,0.8525
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words w_3,0.8153,0.8631,0.8749,0.9537
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words w_5,0.7353,0.8137,0.8321,0.901
-BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words w_9,0.6086,0.8445,0.8804,0.8525
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams PMI w_3,0.6289,0.8929,0.9169,0.9556
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams PMI w_5,0.4458,0.8565,0.8826,0.9018
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams PMI w_9,0.2941,0.8409,0.8868,0.847
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams PPMI w_3,0.594,0.8937,0.9165,0.9551
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams PPMI w_5,0.4331,0.857,0.8836,0.9
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams PPMI w_9,0.2912,0.8424,0.8886,0.8485
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams w_3,0.8153,0.869,0.8809,0.9546
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams w_5,0.7348,0.8184,0.8376,0.9013
-BPIC20_PrepaidTravelCost,Activity-Context N-Grams w_9,0.6025,0.8435,0.8846,0.8485
-BPIC20_PrepaidTravelCost,Bose 2009 Substitution Scores w_3,0.7985,0.8138,0.7825,0.9605
-BPIC20_PrepaidTravelCost,Bose 2009 Substitution Scores w_5,0.7568,0.7728,0.7527,0.9161
-BPIC20_PrepaidTravelCost,Bose 2009 Substitution Scores w_9,0.7416,0.8431,0.8708,0.8854
-BPIC20_PrepaidTravelCost,Chiorrini 2022 Embedding Process Structure,0.9232,0.3646,0.4284,0.7418
-BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec CBOW w_3,0.9336,0.9103,0.9434,0.9851
-BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec CBOW w_5,0.9325,0.9075,0.9367,0.9846
-BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec CBOW w_9,0.9347,0.9049,0.9359,0.987
-BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec skip-gram w_3,0.8858,0.8798,0.9118,0.9788
-BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec skip-gram w_5,0.8804,0.8755,0.9077,0.9783
-BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec skip-gram w_9,0.8767,0.8602,0.8959,0.9784
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9319,0.9021,0.9283,0.9866
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9284,0.8516,0.8862,0.9603
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.9018,0.8603,0.889,0.9008
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9129,0.8861,0.9194,0.9852
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9006,0.8489,0.883,0.9588
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.8532,0.8666,0.8927,0.8962
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.8272,0.7727,0.833,0.9564
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.8115,0.7924,0.8265,0.9469
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.7244,0.8372,0.8603,0.898
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9331,0.8922,0.9121,0.9858
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9377,0.8768,0.8978,0.9564
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.9104,0.874,0.8971,0.893
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9212,0.8898,0.9165,0.985
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.9046,0.8808,0.8992,0.9562
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.8572,0.8762,0.8985,0.8927
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram w_3,0.8242,0.8089,0.8573,0.9624
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram w_5,0.7981,0.8002,0.8261,0.9446
+BPIC20_PrepaidTravelCost,Activity-Activitiy Co Occurrence N-Gram w_9,0.7296,0.8609,0.8823,0.8931
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PMI w_3,0.6657,0.8839,0.9023,0.9574
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PMI w_5,0.4904,0.866,0.8923,0.9213
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PMI w_9,0.3225,0.8639,0.9112,0.8679
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PPMI w_3,0.6059,0.883,0.9002,0.9581
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PPMI w_5,0.461,0.8684,0.8948,0.9194
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words PPMI w_9,0.3174,0.8646,0.9119,0.8688
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words w_3,0.8332,0.8724,0.8696,0.9588
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words w_5,0.7538,0.8326,0.844,0.9207
+BPIC20_PrepaidTravelCost,Activity-Context Bag Of Words w_9,0.6231,0.8654,0.9056,0.8688
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams PMI w_3,0.6361,0.8941,0.9148,0.9603
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams PMI w_5,0.4514,0.8677,0.8939,0.9211
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams PMI w_9,0.2969,0.8635,0.9106,0.8669
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams PPMI w_3,0.6006,0.8953,0.9139,0.9597
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams PPMI w_5,0.4387,0.8692,0.8953,0.9193
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams PPMI w_9,0.2936,0.8639,0.9109,0.8669
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams w_3,0.8332,0.8787,0.8765,0.9597
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams w_5,0.753,0.8417,0.8521,0.9212
+BPIC20_PrepaidTravelCost,Activity-Context N-Grams w_9,0.6157,0.8674,0.9091,0.867
+BPIC20_PrepaidTravelCost,Bose 2009 Substitution Scores w_3,0.7964,0.8215,0.784,0.9633
+BPIC20_PrepaidTravelCost,Bose 2009 Substitution Scores w_5,0.7634,0.7996,0.7782,0.9324
+BPIC20_PrepaidTravelCost,Bose 2009 Substitution Scores w_9,0.7485,0.8661,0.8977,0.8991
+BPIC20_PrepaidTravelCost,Chiorrini 2022 Embedding Process Structure,0.939,0.38,0.4587,0.7621
+BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec CBOW w_3,0.9371,0.913,0.9474,0.9871
+BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec CBOW w_5,0.9374,0.9173,0.9519,0.987
+BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec CBOW w_9,0.938,0.9095,0.9386,0.9887
+BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec skip-gram w_3,0.8886,0.8833,0.9177,0.9832
+BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec skip-gram w_5,0.8815,0.8838,0.9189,0.9811
+BPIC20_PrepaidTravelCost,De Koninck 2018 act2vec skip-gram w_9,0.877,0.8738,0.9154,0.9801
 BPIC20_PrepaidTravelCost,Gamallo Fernandez 2023 Context Based w_3,0.3207,0.0154,0.0127,0.4181
 BPIC20_PrepaidTravelCost,Unit Distance,0.0,0.0567,0.0706,0.0
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9699,0.8881,0.901,0.8295
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9722,0.86,0.8772,0.8266
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.9499,0.8355,0.8645,0.824
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9636,0.8897,0.9004,0.8292
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9587,0.8596,0.884,0.8268
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.951,0.8524,0.8758,0.8253
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9461,0.8535,0.8754,0.8213
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.8944,0.8056,0.8436,0.8152
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.9154,0.8718,0.8681,0.8257
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9719,0.8745,0.889,0.8284
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9692,0.8785,0.8939,0.8287
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.9733,0.8684,0.8856,0.8264
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9648,0.8717,0.885,0.8283
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.9608,0.8904,0.8966,0.8293
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.9673,0.8896,0.893,0.8275
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram w_3,0.9514,0.8789,0.8848,0.8285
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram w_5,0.9332,0.8785,0.8833,0.8285
-BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram w_9,0.9202,0.8799,0.8728,0.8265
-BPIC20_RequestForPayment,Activity-Context Bag Of Words PMI w_3,0.8735,0.9002,0.904,0.8296
-BPIC20_RequestForPayment,Activity-Context Bag Of Words PMI w_5,0.7108,0.8788,0.897,0.8262
-BPIC20_RequestForPayment,Activity-Context Bag Of Words PMI w_9,0.5104,0.885,0.893,0.8224
-BPIC20_RequestForPayment,Activity-Context Bag Of Words PPMI w_3,0.7908,0.9003,0.904,0.8296
-BPIC20_RequestForPayment,Activity-Context Bag Of Words PPMI w_5,0.6728,0.8787,0.897,0.8262
-BPIC20_RequestForPayment,Activity-Context Bag Of Words PPMI w_9,0.4963,0.8852,0.893,0.8224
-BPIC20_RequestForPayment,Activity-Context Bag Of Words w_3,0.9353,0.874,0.8737,0.8279
-BPIC20_RequestForPayment,Activity-Context Bag Of Words w_5,0.8857,0.8617,0.8727,0.8251
-BPIC20_RequestForPayment,Activity-Context Bag Of Words w_9,0.8394,0.8776,0.8893,0.8218
-BPIC20_RequestForPayment,Activity-Context N-Grams PMI w_3,0.8139,0.8931,0.9001,0.8292
-BPIC20_RequestForPayment,Activity-Context N-Grams PMI w_5,0.6488,0.874,0.8929,0.8258
-BPIC20_RequestForPayment,Activity-Context N-Grams PMI w_9,0.487,0.8885,0.8986,0.8227
-BPIC20_RequestForPayment,Activity-Context N-Grams PPMI w_3,0.7835,0.8931,0.9001,0.8292
-BPIC20_RequestForPayment,Activity-Context N-Grams PPMI w_5,0.641,0.874,0.8929,0.8258
-BPIC20_RequestForPayment,Activity-Context N-Grams PPMI w_9,0.4875,0.8885,0.8986,0.8227
-BPIC20_RequestForPayment,Activity-Context N-Grams w_3,0.9353,0.8757,0.8741,0.8281
-BPIC20_RequestForPayment,Activity-Context N-Grams w_5,0.8857,0.8617,0.8734,0.8251
-BPIC20_RequestForPayment,Activity-Context N-Grams w_9,0.8409,0.879,0.8903,0.822
-BPIC20_RequestForPayment,Bose 2009 Substitution Scores w_3,0.8371,0.7753,0.6909,0.8221
-BPIC20_RequestForPayment,Bose 2009 Substitution Scores w_5,0.827,0.7726,0.6954,0.8196
-BPIC20_RequestForPayment,Bose 2009 Substitution Scores w_9,0.8137,0.7922,0.7382,0.8155
-BPIC20_RequestForPayment,Chiorrini 2022 Embedding Process Structure,0.8739,0.4992,0.5472,0.6895
-BPIC20_RequestForPayment,De Koninck 2018 act2vec CBOW w_3,0.8733,0.7403,0.7327,0.8048
-BPIC20_RequestForPayment,De Koninck 2018 act2vec CBOW w_5,0.8693,0.7353,0.733,0.8056
-BPIC20_RequestForPayment,De Koninck 2018 act2vec CBOW w_9,0.8652,0.7358,0.7298,0.8053
-BPIC20_RequestForPayment,De Koninck 2018 act2vec skip-gram w_3,0.8043,0.6772,0.682,0.781
-BPIC20_RequestForPayment,De Koninck 2018 act2vec skip-gram w_5,0.7965,0.6637,0.6703,0.7776
-BPIC20_RequestForPayment,De Koninck 2018 act2vec skip-gram w_9,0.7921,0.6616,0.6745,0.7773
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9718,0.9061,0.9233,0.8511
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9748,0.879,0.8977,0.848
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.9561,0.8599,0.8839,0.8461
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.967,0.9105,0.9236,0.8509
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.962,0.8778,0.9034,0.8481
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.9589,0.8771,0.8948,0.8475
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9452,0.8594,0.8845,0.8412
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.8967,0.8123,0.8526,0.8346
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.9242,0.8815,0.8762,0.847
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9752,0.8962,0.9094,0.8501
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.9738,0.896,0.9117,0.8501
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.9785,0.8867,0.9026,0.8484
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9686,0.8951,0.9067,0.85
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.9661,0.9111,0.918,0.8509
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.9735,0.907,0.9101,0.8495
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram w_3,0.9572,0.8955,0.9004,0.8501
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram w_5,0.9408,0.8933,0.8981,0.8499
+BPIC20_RequestForPayment,Activity-Activitiy Co Occurrence N-Gram w_9,0.9311,0.8903,0.8845,0.8481
+BPIC20_RequestForPayment,Activity-Context Bag Of Words PMI w_3,0.8754,0.9169,0.9246,0.851
+BPIC20_RequestForPayment,Activity-Context Bag Of Words PMI w_5,0.7131,0.8983,0.9141,0.8477
+BPIC20_RequestForPayment,Activity-Context Bag Of Words PMI w_9,0.5166,0.9054,0.9085,0.8454
+BPIC20_RequestForPayment,Activity-Context Bag Of Words PPMI w_3,0.7939,0.917,0.9246,0.851
+BPIC20_RequestForPayment,Activity-Context Bag Of Words PPMI w_5,0.6768,0.8983,0.9141,0.8477
+BPIC20_RequestForPayment,Activity-Context Bag Of Words PPMI w_9,0.5035,0.9056,0.9085,0.8454
+BPIC20_RequestForPayment,Activity-Context Bag Of Words w_3,0.9371,0.876,0.8768,0.8482
+BPIC20_RequestForPayment,Activity-Context Bag Of Words w_5,0.8902,0.8727,0.8796,0.8458
+BPIC20_RequestForPayment,Activity-Context Bag Of Words w_9,0.8398,0.8946,0.9068,0.8445
+BPIC20_RequestForPayment,Activity-Context N-Grams PMI w_3,0.8162,0.9096,0.9174,0.8504
+BPIC20_RequestForPayment,Activity-Context N-Grams PMI w_5,0.6528,0.8914,0.9075,0.8471
+BPIC20_RequestForPayment,Activity-Context N-Grams PMI w_9,0.4938,0.9079,0.9118,0.8455
+BPIC20_RequestForPayment,Activity-Context N-Grams PPMI w_3,0.7856,0.9097,0.9174,0.8504
+BPIC20_RequestForPayment,Activity-Context N-Grams PPMI w_5,0.6449,0.8914,0.9075,0.8471
+BPIC20_RequestForPayment,Activity-Context N-Grams PPMI w_9,0.4946,0.9079,0.9118,0.8455
+BPIC20_RequestForPayment,Activity-Context N-Grams w_3,0.9371,0.8774,0.8769,0.8483
+BPIC20_RequestForPayment,Activity-Context N-Grams w_5,0.8901,0.8723,0.8796,0.8458
+BPIC20_RequestForPayment,Activity-Context N-Grams w_9,0.8414,0.8965,0.9068,0.8446
+BPIC20_RequestForPayment,Bose 2009 Substitution Scores w_3,0.8383,0.7773,0.6898,0.8414
+BPIC20_RequestForPayment,Bose 2009 Substitution Scores w_5,0.8279,0.7738,0.6921,0.8385
+BPIC20_RequestForPayment,Bose 2009 Substitution Scores w_9,0.8159,0.8014,0.7554,0.8359
+BPIC20_RequestForPayment,Chiorrini 2022 Embedding Process Structure,0.8709,0.5023,0.58,0.691
+BPIC20_RequestForPayment,De Koninck 2018 act2vec CBOW w_3,0.8815,0.7528,0.7512,0.8241
+BPIC20_RequestForPayment,De Koninck 2018 act2vec CBOW w_5,0.8762,0.7455,0.7448,0.8217
+BPIC20_RequestForPayment,De Koninck 2018 act2vec CBOW w_9,0.8738,0.7415,0.7454,0.8223
+BPIC20_RequestForPayment,De Koninck 2018 act2vec skip-gram w_3,0.8099,0.7004,0.7093,0.7975
+BPIC20_RequestForPayment,De Koninck 2018 act2vec skip-gram w_5,0.8033,0.6868,0.6983,0.796
+BPIC20_RequestForPayment,De Koninck 2018 act2vec skip-gram w_9,0.7975,0.6815,0.6946,0.7959
 BPIC20_RequestForPayment,Gamallo Fernandez 2023 Context Based w_3,0.4254,0.0335,0.0239,0.3695
 BPIC20_RequestForPayment,Unit Distance,0.1486,0.0586,0.0549,0.0
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.3544,0.0699,0.0119,0.8462
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.1466,0.1017,0.0458,0.3192
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.1974,0.0562,0.0535,0.0253
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.3313,0.0697,0.0119,0.8457
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.0597,0.1017,0.0458,0.315
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.0003,0.0562,0.0535,0.0205
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.1963,0.1223,0.0025,0.8643
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.0177,0.1058,0.047,0.3141
-CCC19,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.0001,0.057,0.0535,0.0217
-CCC19,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.354,0.0699,0.0124,0.8472
-CCC19,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.101,0.0645,0.0784,0.0118
-CCC19,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.0,0.0531,0.064,0.0
-CCC19,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.3303,0.0698,0.0124,0.8467
-CCC19,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.0087,0.0645,0.0784,0.0118
-CCC19,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.0,0.0531,0.064,0.0
-CCC19,Activity-Activitiy Co Occurrence N-Gram w_3,0.193,0.1237,0.0045,0.867
-CCC19,Activity-Activitiy Co Occurrence N-Gram w_5,0.0027,0.0645,0.0784,0.0118
-CCC19,Activity-Activitiy Co Occurrence N-Gram w_9,0.0,0.0531,0.064,0.0
-CCC19,Activity-Context Bag Of Words PMI w_3,0.0124,0.009,0.0011,0.0087
-CCC19,Activity-Context Bag Of Words PMI w_5,0.003,0.0418,0.0458,0.0095
-CCC19,Activity-Context Bag Of Words PMI w_9,0.0,0.0475,0.0535,0.0
-CCC19,Activity-Context Bag Of Words PPMI w_3,0.0011,0.009,0.0011,0.0087
-CCC19,Activity-Context Bag Of Words PPMI w_5,0.0007,0.0418,0.0458,0.0095
-CCC19,Activity-Context Bag Of Words PPMI w_9,0.0,0.0475,0.0535,0.0
-CCC19,Activity-Context Bag Of Words w_3,0.001,0.0112,0.0021,0.009
-CCC19,Activity-Context Bag Of Words w_5,0.0015,0.0424,0.0481,0.0096
-CCC19,Activity-Context Bag Of Words w_9,0.0,0.0475,0.0535,0.0
-CCC19,Activity-Context N-Grams PMI w_3,0.001,0.0092,0.0004,0.0087
-CCC19,Activity-Context N-Grams PMI w_5,0.0007,0.0623,0.0784,0.0096
-CCC19,Activity-Context N-Grams PMI w_9,0.0,0.0531,0.064,0.0
-CCC19,Activity-Context N-Grams PPMI w_3,0.001,0.0092,0.0004,0.0087
-CCC19,Activity-Context N-Grams PPMI w_5,0.0007,0.0623,0.0784,0.0096
-CCC19,Activity-Context N-Grams PPMI w_9,0.0,0.0531,0.064,0.0
-CCC19,Activity-Context N-Grams w_3,0.001,0.0117,0.0018,0.009
-CCC19,Activity-Context N-Grams w_5,0.0015,0.0623,0.0784,0.0096
-CCC19,Activity-Context N-Grams w_9,0.0,0.0531,0.064,0.0
-CCC19,Bose 2009 Substitution Scores w_3,0.2008,0.0049,0.0031,0.2173
-CCC19,Bose 2009 Substitution Scores w_5,0.2789,0.0688,0.0913,0.2365
-CCC19,Bose 2009 Substitution Scores w_9,0.4139,0.0657,0.0687,0.2176
-CCC19,Chiorrini 2022 Embedding Process Structure,0.8684,0.372,0.4054,0.7569
-CCC19,De Koninck 2018 act2vec CBOW w_3,0.722,0.1204,0.1017,0.767
-CCC19,De Koninck 2018 act2vec CBOW w_5,0.6831,0.075,0.0657,0.6864
-CCC19,De Koninck 2018 act2vec CBOW w_9,0.5872,0.029,0.0235,0.5482
-CCC19,De Koninck 2018 act2vec skip-gram w_3,0.55,0.0181,0.0155,0.641
-CCC19,De Koninck 2018 act2vec skip-gram w_5,0.4931,0.0105,0.013,0.5697
-CCC19,De Koninck 2018 act2vec skip-gram w_9,0.3875,0.0055,0.0043,0.4196
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.3629,0.0839,0.0199,0.8432
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.1539,0.0992,0.0287,0.3244
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.1962,0.0425,0.0125,0.0286
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.3398,0.0838,0.0199,0.8426
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.0711,0.0992,0.0287,0.3203
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.0004,0.0424,0.0125,0.0237
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.1981,0.1342,0.0041,0.86
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.0211,0.1041,0.0298,0.3201
+CCC19,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.0001,0.0419,0.0125,0.0243
+CCC19,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.3627,0.0832,0.0209,0.8442
+CCC19,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.1089,0.0677,0.0637,0.027
+CCC19,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.0,0.0463,0.0329,0.0
+CCC19,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.3389,0.0831,0.0209,0.8436
+CCC19,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.0203,0.0677,0.0637,0.027
+CCC19,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.0,0.0463,0.0329,0.0
+CCC19,Activity-Activitiy Co Occurrence N-Gram w_3,0.1945,0.1362,0.0081,0.8629
+CCC19,Activity-Activitiy Co Occurrence N-Gram w_5,0.0061,0.0677,0.0637,0.027
+CCC19,Activity-Activitiy Co Occurrence N-Gram w_9,0.0,0.0463,0.0329,0.0
+CCC19,Activity-Context Bag Of Words PMI w_3,0.013,0.0045,0.0014,0.0202
+CCC19,Activity-Context Bag Of Words PMI w_5,0.004,0.0381,0.0266,0.0225
+CCC19,Activity-Context Bag Of Words PMI w_9,0.0,0.0382,0.0125,0.0
+CCC19,Activity-Context Bag Of Words PPMI w_3,0.0026,0.0045,0.0014,0.0202
+CCC19,Activity-Context Bag Of Words PPMI w_5,0.0016,0.0381,0.0266,0.0225
+CCC19,Activity-Context Bag Of Words PPMI w_9,0.0,0.0382,0.0125,0.0
+CCC19,Activity-Context Bag Of Words w_3,0.002,0.0092,0.0036,0.0209
+CCC19,Activity-Context Bag Of Words w_5,0.0031,0.0422,0.0327,0.0226
+CCC19,Activity-Context Bag Of Words w_9,0.0,0.0382,0.0125,0.0
+CCC19,Activity-Context N-Grams PMI w_3,0.0022,0.0051,0.0003,0.0202
+CCC19,Activity-Context N-Grams PMI w_5,0.0015,0.0635,0.0637,0.0227
+CCC19,Activity-Context N-Grams PMI w_9,0.0,0.0463,0.0329,0.0
+CCC19,Activity-Context N-Grams PPMI w_3,0.0022,0.0051,0.0003,0.0202
+CCC19,Activity-Context N-Grams PPMI w_5,0.0015,0.0635,0.0637,0.0227
+CCC19,Activity-Context N-Grams PPMI w_9,0.0,0.0463,0.0329,0.0
+CCC19,Activity-Context N-Grams w_3,0.002,0.0097,0.0025,0.021
+CCC19,Activity-Context N-Grams w_5,0.003,0.0635,0.0637,0.0227
+CCC19,Activity-Context N-Grams w_9,0.0,0.0463,0.0329,0.0
+CCC19,Bose 2009 Substitution Scores w_3,0.2093,0.0084,0.0047,0.2313
+CCC19,Bose 2009 Substitution Scores w_5,0.2825,0.072,0.0793,0.2549
+CCC19,Bose 2009 Substitution Scores w_9,0.4209,0.0634,0.0536,0.2239
+CCC19,Chiorrini 2022 Embedding Process Structure,0.8544,0.3498,0.3706,0.7412
+CCC19,De Koninck 2018 act2vec CBOW w_3,0.7122,0.1158,0.111,0.758
+CCC19,De Koninck 2018 act2vec CBOW w_5,0.6717,0.0714,0.0632,0.674
+CCC19,De Koninck 2018 act2vec CBOW w_9,0.5784,0.0335,0.0256,0.5441
+CCC19,De Koninck 2018 act2vec skip-gram w_3,0.5426,0.0195,0.0154,0.6344
+CCC19,De Koninck 2018 act2vec skip-gram w_5,0.4793,0.0111,0.0077,0.5574
+CCC19,De Koninck 2018 act2vec skip-gram w_9,0.3755,0.0058,0.0023,0.4122
 CCC19,Gamallo Fernandez 2023 Context Based w_3,0.2921,0.0533,0.046,0.5639
 CCC19,Unit Distance,0.0,0.0531,0.064,0.0
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.7988,0.6327,0.7016,0.8166
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.7023,0.5355,0.5381,0.6449
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.6778,0.4991,0.5125,0.5338
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.7755,0.6311,0.7007,0.8156
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.5823,0.5203,0.532,0.638
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.5281,0.5162,0.5252,0.5294
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.6685,0.5618,0.6274,0.7806
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.4991,0.5099,0.5252,0.6304
-Env Permit,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.4531,0.5158,0.5252,0.5291
-Env Permit,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.8211,0.6454,0.6996,0.8099
-Env Permit,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.7105,0.5388,0.5463,0.6117
-Env Permit,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7083,0.503,0.5105,0.5093
-Env Permit,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.7722,0.6406,0.6954,0.8084
-Env Permit,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.5841,0.5403,0.5443,0.6082
-Env Permit,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.513,0.5029,0.5105,0.5079
-Env Permit,Activity-Activitiy Co Occurrence N-Gram w_3,0.6682,0.5879,0.6537,0.7869
-Env Permit,Activity-Activitiy Co Occurrence N-Gram w_5,0.4849,0.5303,0.5349,0.6044
-Env Permit,Activity-Activitiy Co Occurrence N-Gram w_9,0.4385,0.4987,0.5071,0.5079
-Env Permit,Activity-Context Bag Of Words PMI w_3,0.6571,0.6593,0.7349,0.7532
-Env Permit,Activity-Context Bag Of Words PMI w_5,0.2957,0.5365,0.5636,0.5421
-Env Permit,Activity-Context Bag Of Words PMI w_9,0.1813,0.5081,0.531,0.49
-Env Permit,Activity-Context Bag Of Words PPMI w_3,0.5183,0.6702,0.7404,0.7527
-Env Permit,Activity-Context Bag Of Words PPMI w_5,0.2434,0.5366,0.5636,0.541
-Env Permit,Activity-Context Bag Of Words PPMI w_9,0.179,0.5088,0.531,0.4908
-Env Permit,Activity-Context Bag Of Words w_3,0.692,0.665,0.7204,0.7526
-Env Permit,Activity-Context Bag Of Words w_5,0.4355,0.5373,0.5474,0.5404
-Env Permit,Activity-Context Bag Of Words w_9,0.3797,0.5036,0.5281,0.4906
-Env Permit,Activity-Context N-Grams PMI w_3,0.5586,0.6872,0.7467,0.7543
-Env Permit,Activity-Context N-Grams PMI w_5,0.2563,0.5401,0.5643,0.5386
-Env Permit,Activity-Context N-Grams PMI w_9,0.1666,0.4997,0.5123,0.4735
-Env Permit,Activity-Context N-Grams PPMI w_3,0.5017,0.6877,0.7467,0.753
-Env Permit,Activity-Context N-Grams PPMI w_5,0.2403,0.5401,0.5643,0.538
-Env Permit,Activity-Context N-Grams PPMI w_9,0.1667,0.4997,0.5123,0.4735
-Env Permit,Activity-Context N-Grams w_3,0.6906,0.6706,0.7235,0.7516
-Env Permit,Activity-Context N-Grams w_5,0.4353,0.5411,0.563,0.5378
-Env Permit,Activity-Context N-Grams w_9,0.3711,0.4968,0.5117,0.4732
-Env Permit,Bose 2009 Substitution Scores w_3,0.7182,0.6441,0.6733,0.7902
-Env Permit,Bose 2009 Substitution Scores w_5,0.6228,0.5421,0.5488,0.6536
-Env Permit,Bose 2009 Substitution Scores w_9,0.6643,0.4701,0.4852,0.535
-Env Permit,Chiorrini 2022 Embedding Process Structure,0.8775,0.4077,0.4923,0.7591
-Env Permit,De Koninck 2018 act2vec CBOW w_3,0.839,0.5586,0.607,0.8597
-Env Permit,De Koninck 2018 act2vec CBOW w_5,0.8306,0.5291,0.5675,0.8478
-Env Permit,De Koninck 2018 act2vec CBOW w_9,0.8184,0.4993,0.5175,0.8396
-Env Permit,De Koninck 2018 act2vec skip-gram w_3,0.7812,0.5165,0.5518,0.8426
-Env Permit,De Koninck 2018 act2vec skip-gram w_5,0.7664,0.4877,0.514,0.8313
-Env Permit,De Koninck 2018 act2vec skip-gram w_9,0.7579,0.4655,0.4995,0.8279
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.7984,0.6468,0.7125,0.8263
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.6947,0.5516,0.5587,0.6472
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.6714,0.5194,0.5439,0.536
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.774,0.6452,0.7111,0.8253
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.5721,0.5385,0.5495,0.6388
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.5196,0.5325,0.5532,0.5313
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.669,0.5815,0.6481,0.7909
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.4987,0.5269,0.5361,0.6329
+Env Permit,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.4571,0.5366,0.5505,0.5311
+Env Permit,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.8195,0.6522,0.7073,0.8212
+Env Permit,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.7013,0.5545,0.5654,0.6142
+Env Permit,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.711,0.5256,0.5351,0.5148
+Env Permit,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.7713,0.6462,0.699,0.8192
+Env Permit,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.5725,0.559,0.5687,0.6096
+Env Permit,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.5084,0.5255,0.5351,0.5135
+Env Permit,Activity-Activitiy Co Occurrence N-Gram w_3,0.673,0.6025,0.6656,0.799
+Env Permit,Activity-Activitiy Co Occurrence N-Gram w_5,0.4905,0.552,0.553,0.6068
+Env Permit,Activity-Activitiy Co Occurrence N-Gram w_9,0.4444,0.5271,0.5349,0.5139
+Env Permit,Activity-Context Bag Of Words PMI w_3,0.6432,0.6635,0.7264,0.7638
+Env Permit,Activity-Context Bag Of Words PMI w_5,0.2829,0.5478,0.5764,0.5452
+Env Permit,Activity-Context Bag Of Words PMI w_9,0.1638,0.5254,0.553,0.4981
+Env Permit,Activity-Context Bag Of Words PPMI w_3,0.4989,0.6751,0.7338,0.763
+Env Permit,Activity-Context Bag Of Words PPMI w_5,0.2315,0.5478,0.5764,0.5442
+Env Permit,Activity-Context Bag Of Words PPMI w_9,0.1617,0.5259,0.553,0.4982
+Env Permit,Activity-Context Bag Of Words w_3,0.6923,0.6679,0.7177,0.763
+Env Permit,Activity-Context Bag Of Words w_5,0.4396,0.5492,0.5654,0.5438
+Env Permit,Activity-Context Bag Of Words w_9,0.3853,0.522,0.5499,0.4982
+Env Permit,Activity-Context N-Grams PMI w_3,0.5427,0.6967,0.7498,0.7656
+Env Permit,Activity-Context N-Grams PMI w_5,0.2448,0.5542,0.5843,0.5397
+Env Permit,Activity-Context N-Grams PMI w_9,0.1576,0.5213,0.5418,0.4835
+Env Permit,Activity-Context N-Grams PPMI w_3,0.4851,0.6971,0.7498,0.7642
+Env Permit,Activity-Context N-Grams PPMI w_5,0.2291,0.5542,0.5843,0.5391
+Env Permit,Activity-Context N-Grams PPMI w_9,0.1577,0.5213,0.5418,0.4835
+Env Permit,Activity-Context N-Grams w_3,0.6903,0.6729,0.7215,0.7625
+Env Permit,Activity-Context N-Grams w_5,0.4392,0.5556,0.5833,0.5387
+Env Permit,Activity-Context N-Grams w_9,0.3772,0.5173,0.538,0.4831
+Env Permit,Bose 2009 Substitution Scores w_3,0.7075,0.6507,0.6846,0.8004
+Env Permit,Bose 2009 Substitution Scores w_5,0.6038,0.5539,0.5653,0.6569
+Env Permit,Bose 2009 Substitution Scores w_9,0.6637,0.4914,0.5098,0.5459
+Env Permit,Chiorrini 2022 Embedding Process Structure,0.8816,0.4189,0.5047,0.7753
+Env Permit,De Koninck 2018 act2vec CBOW w_3,0.8434,0.5865,0.6324,0.8794
+Env Permit,De Koninck 2018 act2vec CBOW w_5,0.8342,0.5452,0.5825,0.8672
+Env Permit,De Koninck 2018 act2vec CBOW w_9,0.8237,0.5202,0.5521,0.8578
+Env Permit,De Koninck 2018 act2vec skip-gram w_3,0.7843,0.5483,0.5824,0.8609
+Env Permit,De Koninck 2018 act2vec skip-gram w_5,0.769,0.5173,0.5526,0.8523
+Env Permit,De Koninck 2018 act2vec skip-gram w_9,0.7622,0.5025,0.5377,0.8483
 Env Permit,Gamallo Fernandez 2023 Context Based w_3,0.3315,0.0202,0.0173,0.3765
 Env Permit,Unit Distance,0.0393,0.0535,0.072,0.0
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.7284,0.5356,0.601,0.661
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.7412,0.518,0.5719,0.6449
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.6468,0.4516,0.5066,0.56
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.7111,0.5371,0.6007,0.6593
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.6886,0.5135,0.5649,0.6428
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.6263,0.4397,0.4996,0.5537
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.7068,0.5857,0.6523,0.6703
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7009,0.5929,0.6252,0.6725
-Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.6395,0.5346,0.5555,0.6013
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.7834,0.5593,0.6208,0.6696
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.752,0.5225,0.5598,0.6172
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7493,0.5411,0.5752,0.5995
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.7164,0.5661,0.6134,0.6667
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.6581,0.548,0.5684,0.6155
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.6359,0.5426,0.5764,0.5938
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram w_3,0.7216,0.6435,0.6915,0.6905
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram w_5,0.6676,0.5836,0.5934,0.6356
-Helpdesk,Activity-Activitiy Co Occurrence N-Gram w_9,0.6463,0.5639,0.5649,0.6132
-Helpdesk,Activity-Context Bag Of Words PMI w_3,0.5276,0.4694,0.4927,0.5999
-Helpdesk,Activity-Context Bag Of Words PMI w_5,0.354,0.4818,0.5042,0.5728
-Helpdesk,Activity-Context Bag Of Words PMI w_9,0.2361,0.514,0.5291,0.5536
-Helpdesk,Activity-Context Bag Of Words PPMI w_3,0.3155,0.4694,0.4341,0.6052
-Helpdesk,Activity-Context Bag Of Words PPMI w_5,0.263,0.4806,0.4887,0.5857
-Helpdesk,Activity-Context Bag Of Words PPMI w_9,0.1691,0.5225,0.5391,0.5472
-Helpdesk,Activity-Context Bag Of Words w_3,0.5913,0.5825,0.6118,0.629
-Helpdesk,Activity-Context Bag Of Words w_5,0.5203,0.5216,0.5028,0.5922
-Helpdesk,Activity-Context Bag Of Words w_9,0.4551,0.508,0.5079,0.5437
-Helpdesk,Activity-Context N-Grams PMI w_3,0.4367,0.4714,0.4812,0.5955
-Helpdesk,Activity-Context N-Grams PMI w_5,0.2913,0.4868,0.4925,0.5396
-Helpdesk,Activity-Context N-Grams PMI w_9,0.1842,0.5352,0.5385,0.5545
-Helpdesk,Activity-Context N-Grams PPMI w_3,0.3023,0.4901,0.4902,0.6092
-Helpdesk,Activity-Context N-Grams PPMI w_5,0.2098,0.5001,0.4948,0.5558
-Helpdesk,Activity-Context N-Grams PPMI w_9,0.1554,0.535,0.5405,0.5528
-Helpdesk,Activity-Context N-Grams w_3,0.5926,0.5839,0.6122,0.6292
-Helpdesk,Activity-Context N-Grams w_5,0.4864,0.5511,0.5458,0.5605
-Helpdesk,Activity-Context N-Grams w_9,0.4634,0.5432,0.5325,0.5524
-Helpdesk,Bose 2009 Substitution Scores w_3,0.7254,0.5017,0.4937,0.642
-Helpdesk,Bose 2009 Substitution Scores w_5,0.7753,0.437,0.4186,0.548
-Helpdesk,Bose 2009 Substitution Scores w_9,0.818,0.3966,0.37,0.5303
-Helpdesk,Chiorrini 2022 Embedding Process Structure,0.8784,0.4327,0.5345,0.7537
-Helpdesk,De Koninck 2018 act2vec CBOW w_3,0.7216,0.3655,0.3801,0.7225
-Helpdesk,De Koninck 2018 act2vec CBOW w_5,0.7216,0.3576,0.3495,0.7152
-Helpdesk,De Koninck 2018 act2vec CBOW w_9,0.7177,0.3357,0.3338,0.7063
-Helpdesk,De Koninck 2018 act2vec skip-gram w_3,0.6975,0.3627,0.3724,0.738
-Helpdesk,De Koninck 2018 act2vec skip-gram w_5,0.6915,0.3537,0.3503,0.7354
-Helpdesk,De Koninck 2018 act2vec skip-gram w_9,0.6833,0.3348,0.3327,0.7322
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.7333,0.5202,0.5811,0.6554
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.7378,0.5047,0.5606,0.6366
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.6537,0.4361,0.4907,0.5533
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.7187,0.5195,0.5809,0.6534
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.6891,0.5003,0.5494,0.6351
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.6333,0.4233,0.4838,0.5475
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.7141,0.579,0.6423,0.6657
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.7011,0.5706,0.5983,0.6616
+Helpdesk,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.6474,0.5051,0.5377,0.5921
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.7909,0.5412,0.5978,0.6638
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.7591,0.512,0.5491,0.6147
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7501,0.5297,0.5585,0.5942
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.7236,0.5391,0.5912,0.659
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.6647,0.5329,0.5589,0.6133
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.64,0.5253,0.5561,0.5881
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram w_3,0.7255,0.6294,0.6765,0.6833
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram w_5,0.6767,0.5762,0.5892,0.6327
+Helpdesk,Activity-Activitiy Co Occurrence N-Gram w_9,0.6562,0.5565,0.5651,0.6081
+Helpdesk,Activity-Context Bag Of Words PMI w_3,0.5489,0.4603,0.4882,0.5953
+Helpdesk,Activity-Context Bag Of Words PMI w_5,0.3668,0.4761,0.4923,0.5638
+Helpdesk,Activity-Context Bag Of Words PMI w_9,0.2504,0.4877,0.5007,0.5445
+Helpdesk,Activity-Context Bag Of Words PPMI w_3,0.343,0.4681,0.4514,0.5987
+Helpdesk,Activity-Context Bag Of Words PPMI w_5,0.2791,0.4691,0.4805,0.5732
+Helpdesk,Activity-Context Bag Of Words PPMI w_9,0.1815,0.4942,0.5095,0.5352
+Helpdesk,Activity-Context Bag Of Words w_3,0.605,0.5742,0.6007,0.6222
+Helpdesk,Activity-Context Bag Of Words w_5,0.5273,0.5187,0.5123,0.5807
+Helpdesk,Activity-Context Bag Of Words w_9,0.4649,0.4827,0.4872,0.5338
+Helpdesk,Activity-Context N-Grams PMI w_3,0.46,0.479,0.49,0.5927
+Helpdesk,Activity-Context N-Grams PMI w_5,0.3141,0.4808,0.4875,0.5354
+Helpdesk,Activity-Context N-Grams PMI w_9,0.1992,0.5071,0.5131,0.5471
+Helpdesk,Activity-Context N-Grams PPMI w_3,0.3293,0.4926,0.5041,0.6039
+Helpdesk,Activity-Context N-Grams PPMI w_5,0.2309,0.4915,0.4923,0.5476
+Helpdesk,Activity-Context N-Grams PPMI w_9,0.169,0.5053,0.5131,0.5438
+Helpdesk,Activity-Context N-Grams w_3,0.606,0.5759,0.6024,0.6226
+Helpdesk,Activity-Context N-Grams w_5,0.4981,0.534,0.5337,0.553
+Helpdesk,Activity-Context N-Grams w_9,0.4734,0.5177,0.5066,0.544
+Helpdesk,Bose 2009 Substitution Scores w_3,0.7347,0.491,0.4853,0.6377
+Helpdesk,Bose 2009 Substitution Scores w_5,0.7707,0.4336,0.4167,0.543
+Helpdesk,Bose 2009 Substitution Scores w_9,0.8194,0.3977,0.374,0.5289
+Helpdesk,Chiorrini 2022 Embedding Process Structure,0.8867,0.4121,0.4925,0.7488
+Helpdesk,De Koninck 2018 act2vec CBOW w_3,0.7328,0.3417,0.3431,0.7123
+Helpdesk,De Koninck 2018 act2vec CBOW w_5,0.7315,0.3358,0.3239,0.705
+Helpdesk,De Koninck 2018 act2vec CBOW w_9,0.7304,0.3288,0.3194,0.7035
+Helpdesk,De Koninck 2018 act2vec skip-gram w_3,0.7067,0.3498,0.3551,0.7227
+Helpdesk,De Koninck 2018 act2vec skip-gram w_5,0.6999,0.3379,0.3221,0.7171
+Helpdesk,De Koninck 2018 act2vec skip-gram w_9,0.6975,0.3473,0.3415,0.7234
 Helpdesk,Gamallo Fernandez 2023 Context Based w_3,0.3254,0.0587,0.0462,0.4084
 Helpdesk,Unit Distance,0.0701,0.075,0.063,0.0
 Hospital Billing,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9603,0.9299,0.9558,0.9285
@@ -1288,51 +1288,51 @@ RTFM,De Koninck 2018 act2vec skip-gram w_3,0.8474,0.8485,0.8446,0.9219
 RTFM,De Koninck 2018 act2vec skip-gram w_5,0.8401,0.8453,0.844,0.9149
 RTFM,De Koninck 2018 act2vec skip-gram w_9,0.8409,0.8425,0.841,0.9141
 RTFM,Unit Distance,0.0,0.0934,0.0807,0.0
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9445,0.6468,0.7638,0.908
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9188,0.5698,0.6801,0.8923
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.8764,0.6737,0.716,0.9274
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9396,0.6393,0.7568,0.9056
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9089,0.5916,0.7008,0.8958
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.8232,0.649,0.6921,0.9117
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9436,0.7436,0.8125,0.9496
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.8959,0.7088,0.743,0.94
-Sepsis,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.7136,0.6145,0.6015,0.9131
-Sepsis,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9399,0.6625,0.7705,0.9141
-Sepsis,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.899,0.6547,0.7395,0.9205
-Sepsis,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7799,0.6577,0.6852,0.8535
-Sepsis,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9267,0.659,0.765,0.9129
-Sepsis,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.8625,0.6673,0.7474,0.9112
-Sepsis,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.6381,0.6547,0.6702,0.8145
-Sepsis,Activity-Activitiy Co Occurrence N-Gram w_3,0.9374,0.776,0.8407,0.9551
-Sepsis,Activity-Activitiy Co Occurrence N-Gram w_5,0.8399,0.7505,0.7633,0.9525
-Sepsis,Activity-Activitiy Co Occurrence N-Gram w_9,0.4914,0.6346,0.6267,0.86
-Sepsis,Activity-Context Bag Of Words PMI w_3,0.615,0.7906,0.8223,0.9444
-Sepsis,Activity-Context Bag Of Words PMI w_5,0.3853,0.7661,0.7897,0.9188
-Sepsis,Activity-Context Bag Of Words PMI w_9,0.2236,0.7466,0.7653,0.8719
-Sepsis,Activity-Context Bag Of Words PPMI w_3,0.5536,0.7762,0.8129,0.9245
-Sepsis,Activity-Context Bag Of Words PPMI w_5,0.3357,0.7622,0.7869,0.9069
-Sepsis,Activity-Context Bag Of Words PPMI w_9,0.2071,0.7438,0.7634,0.8683
-Sepsis,Activity-Context Bag Of Words w_3,0.717,0.6975,0.7243,0.8939
-Sepsis,Activity-Context Bag Of Words w_5,0.5929,0.6169,0.6312,0.8666
-Sepsis,Activity-Context Bag Of Words w_9,0.4588,0.6587,0.6638,0.8555
-Sepsis,Activity-Context N-Grams PMI w_3,0.6016,0.8144,0.8474,0.9466
-Sepsis,Activity-Context N-Grams PMI w_5,0.2969,0.7744,0.8031,0.9001
-Sepsis,Activity-Context N-Grams PMI w_9,0.112,0.6934,0.7277,0.7639
-Sepsis,Activity-Context N-Grams PPMI w_3,0.5431,0.814,0.8454,0.9315
-Sepsis,Activity-Context N-Grams PPMI w_5,0.2675,0.7733,0.8023,0.8898
-Sepsis,Activity-Context N-Grams PPMI w_9,0.1101,0.6933,0.7277,0.7629
-Sepsis,Activity-Context N-Grams w_3,0.7214,0.7348,0.7591,0.91
-Sepsis,Activity-Context N-Grams w_5,0.5086,0.6683,0.6678,0.8681
-Sepsis,Activity-Context N-Grams w_9,0.2701,0.6703,0.691,0.7569
-Sepsis,Bose 2009 Substitution Scores w_3,0.805,0.737,0.7449,0.9171
-Sepsis,Bose 2009 Substitution Scores w_5,0.7899,0.656,0.6517,0.8701
-Sepsis,Bose 2009 Substitution Scores w_9,0.7015,0.6498,0.6687,0.8148
-Sepsis,Chiorrini 2022 Embedding Process Structure,0.9051,0.4414,0.4839,0.8249
-Sepsis,De Koninck 2018 act2vec CBOW w_3,0.6789,0.5409,0.5734,0.7193
-Sepsis,De Koninck 2018 act2vec CBOW w_5,0.6765,0.5367,0.5605,0.7211
-Sepsis,De Koninck 2018 act2vec CBOW w_9,0.6793,0.5391,0.5579,0.7313
-Sepsis,De Koninck 2018 act2vec skip-gram w_3,0.6769,0.5653,0.5971,0.8085
-Sepsis,De Koninck 2018 act2vec skip-gram w_5,0.668,0.5552,0.5782,0.798
-Sepsis,De Koninck 2018 act2vec skip-gram w_9,0.6694,0.5401,0.5681,0.8007
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PMI w_3,0.9363,0.6552,0.7593,0.9121
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PMI w_5,0.9166,0.594,0.708,0.8993
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PMI w_9,0.8752,0.693,0.726,0.9286
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3,0.9318,0.6441,0.7504,0.9091
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5,0.9052,0.6038,0.7168,0.8979
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9,0.8208,0.6798,0.7121,0.9138
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words w_3,0.9343,0.7494,0.8136,0.9511
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words w_5,0.8855,0.7203,0.7507,0.9385
+Sepsis,Activity-Activitiy Co Occurrence Bag Of Words w_9,0.7095,0.6317,0.6163,0.9123
+Sepsis,Activity-Activitiy Co Occurrence N-Gram PMI w_3,0.9299,0.6797,0.7804,0.9199
+Sepsis,Activity-Activitiy Co Occurrence N-Gram PMI w_5,0.8922,0.6624,0.7418,0.9235
+Sepsis,Activity-Activitiy Co Occurrence N-Gram PMI w_9,0.7843,0.676,0.6975,0.8544
+Sepsis,Activity-Activitiy Co Occurrence N-Gram PPMI w_3,0.9156,0.6664,0.7653,0.9173
+Sepsis,Activity-Activitiy Co Occurrence N-Gram PPMI w_5,0.8549,0.6588,0.7347,0.9114
+Sepsis,Activity-Activitiy Co Occurrence N-Gram PPMI w_9,0.6511,0.6779,0.6907,0.8187
+Sepsis,Activity-Activitiy Co Occurrence N-Gram w_3,0.9288,0.7847,0.845,0.9566
+Sepsis,Activity-Activitiy Co Occurrence N-Gram w_5,0.8315,0.7477,0.7629,0.9512
+Sepsis,Activity-Activitiy Co Occurrence N-Gram w_9,0.4951,0.6539,0.6498,0.8581
+Sepsis,Activity-Context Bag Of Words PMI w_3,0.6124,0.799,0.8406,0.9443
+Sepsis,Activity-Context Bag Of Words PMI w_5,0.387,0.7739,0.8039,0.921
+Sepsis,Activity-Context Bag Of Words PMI w_9,0.2306,0.7579,0.7848,0.8719
+Sepsis,Activity-Context Bag Of Words PPMI w_3,0.5538,0.7896,0.8351,0.9257
+Sepsis,Activity-Context Bag Of Words PPMI w_5,0.3403,0.7686,0.7998,0.9092
+Sepsis,Activity-Context Bag Of Words PPMI w_9,0.2155,0.7529,0.7826,0.8679
+Sepsis,Activity-Context Bag Of Words w_3,0.7174,0.723,0.7426,0.8965
+Sepsis,Activity-Context Bag Of Words w_5,0.5879,0.6389,0.6553,0.8724
+Sepsis,Activity-Context Bag Of Words w_9,0.4628,0.676,0.6846,0.8555
+Sepsis,Activity-Context N-Grams PMI w_3,0.5989,0.8292,0.8675,0.948
+Sepsis,Activity-Context N-Grams PMI w_5,0.3,0.7881,0.8209,0.9028
+Sepsis,Activity-Context N-Grams PMI w_9,0.1214,0.7065,0.7346,0.7667
+Sepsis,Activity-Context N-Grams PPMI w_3,0.5404,0.8275,0.867,0.9341
+Sepsis,Activity-Context N-Grams PPMI w_5,0.2714,0.7867,0.8195,0.8934
+Sepsis,Activity-Context N-Grams PPMI w_9,0.1196,0.7065,0.7346,0.7658
+Sepsis,Activity-Context N-Grams w_3,0.7217,0.7585,0.7766,0.9137
+Sepsis,Activity-Context N-Grams w_5,0.5108,0.6856,0.6913,0.8721
+Sepsis,Activity-Context N-Grams w_9,0.2806,0.6787,0.7034,0.7602
+Sepsis,Bose 2009 Substitution Scores w_3,0.8088,0.757,0.7597,0.9233
+Sepsis,Bose 2009 Substitution Scores w_5,0.7931,0.6774,0.6785,0.8758
+Sepsis,Bose 2009 Substitution Scores w_9,0.7114,0.6715,0.6838,0.8254
+Sepsis,Chiorrini 2022 Embedding Process Structure,0.8762,0.4101,0.4664,0.7947
+Sepsis,De Koninck 2018 act2vec CBOW w_3,0.6957,0.5659,0.5964,0.7424
+Sepsis,De Koninck 2018 act2vec CBOW w_5,0.694,0.5653,0.5931,0.7508
+Sepsis,De Koninck 2018 act2vec CBOW w_9,0.6957,0.5646,0.5968,0.7584
+Sepsis,De Koninck 2018 act2vec skip-gram w_3,0.6877,0.5982,0.6254,0.8234
+Sepsis,De Koninck 2018 act2vec skip-gram w_5,0.6878,0.5832,0.6122,0.8283
+Sepsis,De Koninck 2018 act2vec skip-gram w_9,0.6858,0.5775,0.6104,0.8291
 Sepsis,Gamallo Fernandez 2023 Context Based w_3,0.3232,0.0322,0.0236,0.4277
 Sepsis,Unit Distance,0.0,0.075,0.0921,0.0
