@@ -105,7 +105,7 @@ This machine has no CUDA GPU. TensorFlow in the Evermann script is therefore for
 
 The author Evermann results are saved in `rerun-group-5/output/author_results_everman/`.
 
-The 20 paper logs are in `raw_datasets/`. Three file names were changed so they match the committed splits and the result folders used by the analysis script:
+The 20 paper logs were copied into `raw_datasets/`. Three file names were changed so they match the committed splits and the result folders used by the analysis script:
 
 - `BPI_Challenge_2012_A.xes.gz` → `BPIC12_A.xes.gz`
 - `BPI_Challenge_2012_O.xes.gz` → `BPIC12_O.xes.gz`
@@ -113,16 +113,24 @@ The 20 paper logs are in `raw_datasets/`. Three file names were changed so they 
 
 The duplicate `BPI_Challenge_2013_closed_problems.xes.gz` was removed because `BPIC13_closed_problems.xes.gz` is already present.
 
-Then run:
+The first full 20-log run was stopped because it was too slow. Next-activity keeps every log that was already finished, plus the remaining logs from the intrinsic subset. Next-activity has no `BPIC12` or `CCC19`.
+
+Kept because they were already finished: `Helpdesk`, `BPIC12_O`, `BPIC12_W`, `BPIC13_incidents`, `BPIC15_1`, `BPIC15_3`, `BPIC15_5`, `nasa`.
+
+Still to compute: `SEPSIS`, `env_permit`, `BPIC13_closed_problems`, `BPIC13_open_problems`, `BPI_2020_DomesticDeclarations`, `BPI_2020_InternationalDeclarations`, `BPI_2020_PermitLog`, `BPI_2020_PrepaidTravelCost`, `BPI_2020_RequestForPayment`.
+
+Omitted because they were not finished: `BPIC12_A`, `BPIC15_2`, `BPIC15_4`.
+
+Finished log files were moved out of `raw_datasets/` so a restart does not recompute them. The omitted unfinished logs are in `raw_datasets_excluded_runtime/`. `BPI_2020_PrepaidTravelCost` was interrupted and has to be recomputed.
+
+Do not delete `results_everman` before the remaining run. Then:
 
 ```bash
-rm -rf evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman
-mkdir -p evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/next_activity_prediction/next_activity_prediction_everman.py
 PYTHONPATH=. python additional_scripts/calculate_next_activity_results_everman.py
 ```
 
-The `rm` step keeps leftover author files, including Gamallo, out of the rerun averages. Close the plot windows from the calculate script.
+Close the plot windows from the calculate script.
 
 ## 9. Runtime analysis
 

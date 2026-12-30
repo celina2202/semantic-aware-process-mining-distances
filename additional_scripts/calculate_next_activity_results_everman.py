@@ -9,16 +9,18 @@ import re
 EVENT_LOGS_DIR = os.path.join(ROOT_DIR , "evaluation", "evaluation_of_activity_distances", "next_activity_prediction", "results_everman")
 
 all_logs = [
-            'BPIC12_A',
+            # Intrinsic overlap plus already finished extra logs.
+            # Still omitted because they were not finished: BPIC12_A, BPIC15_2, BPIC15_4.
+            # 'BPIC12_A',
             'BPIC12_O',
             'BPIC12_W',
             'BPIC13_closed_problems',
             'BPIC13_incidents',
             'BPIC13_open_problems',
             'BPIC15_1',
-            'BPIC15_2',
+            # 'BPIC15_2',
             'BPIC15_3',
-            'BPIC15_4',
+            # 'BPIC15_4',
             "BPIC15_5",
             'BPI_2020_DomesticDeclarations',
             'BPI_2020_InternationalDeclarations',
