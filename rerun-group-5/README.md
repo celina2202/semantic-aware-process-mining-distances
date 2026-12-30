@@ -105,42 +105,120 @@ This machine has no CUDA GPU. TensorFlow in the Evermann script is therefore for
 
 The author Evermann results are saved in `rerun-group-5/output/author_results_everman/`.
 
-The 20 paper logs were copied into `raw_datasets/`. Three file names were changed so they match the committed splits and the result folders used by the analysis script:
+We copied the 20 paper logs into `raw_datasets/` and fixed three names so they match the committed splits:
 
 - `BPI_Challenge_2012_A.xes.gz` → `BPIC12_A.xes.gz`
 - `BPI_Challenge_2012_O.xes.gz` → `BPIC12_O.xes.gz`
 - `BPI_Challenge_2012_W.xes.gz` → `BPIC12_W.xes.gz`
 
-The duplicate `BPI_Challenge_2013_closed_problems.xes.gz` was removed because `BPIC13_closed_problems.xes.gz` is already present.
+Then we started the full 20-log run:
 
-The first full 20-log run was stopped because it was too slow. Next-activity keeps every log that was already finished, plus the remaining logs from the intrinsic subset. Next-activity has no `BPIC12` or `CCC19`.
+```bash
+rm -rf evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman
+mkdir -p evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman
+PYTHONPATH=. python evaluation/evaluation_of_activity_distances/next_activity_prediction/next_activity_prediction_everman.py
+```
 
-Kept because they were already finished: `Helpdesk`, `BPIC12_O`, `BPIC12_W`, `BPIC13_incidents`, `BPIC15_1`, `BPIC15_3`, `BPIC15_5`, `nasa`.
+That run was too slow on CPU. After about 31 hours it had only finished 8 of 20 logs and was still on `BPI_2020_PrepaidTravelCost`, so we stopped it.
 
-Still to compute: `SEPSIS`, `env_permit`, `BPIC13_closed_problems`, `BPIC13_open_problems`, `BPI_2020_DomesticDeclarations`, `BPI_2020_InternationalDeclarations`, `BPI_2020_PermitLog`, `BPI_2020_PrepaidTravelCost`, `BPI_2020_RequestForPayment`.
+We reduced the scope like the intrinsic rerun:
 
-Omitted because they were not finished: `BPIC12_A`, `BPIC15_2`, `BPIC15_4`.
+- keep logs that were already finished
+- compute only the remaining overlap with the intrinsic subset
+- omit unfinished extra logs
 
-Finished log files were moved out of `raw_datasets/` so a restart does not recompute them. The omitted unfinished logs are in `raw_datasets_excluded_runtime/`. `BPI_2020_PrepaidTravelCost` was interrupted and has to be recomputed.
+Next-activity has no `BPIC12` or `CCC19`. Eight logs were already complete and kept in `results_everman/`:
 
-Do not delete `results_everman` before the remaining run. Then:
+`Helpdesk`, `BPIC12_O`, `BPIC12_W`, `BPIC13_incidents`, `BPIC15_1`, `BPIC15_3`, `BPIC15_5`, `nasa`
+
+We moved their `.xes.gz` files to `raw_datasets_finished/` and moved `BPIC12_A`, `BPIC15_2`, and `BPIC15_4` to `raw_datasets_excluded_runtime/` so they would not be picked up again. We updated `all_logs` in `additional_scripts/calculate_next_activity_results_everman.py` to match this 17-log set.
+
+We restarted without deleting `results_everman`:
 
 ```bash
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/next_activity_prediction/next_activity_prediction_everman.py
 PYTHONPATH=. python additional_scripts/calculate_next_activity_results_everman.py
 ```
 
-Close the plot windows from the calculate script.
+That finished the remaining nine logs:
+
+`SEPSIS`, `env_permit`, `BPIC13_closed_problems`, `BPIC13_open_problems`, `BPI_2020_DomesticDeclarations`, `BPI_2020_InternationalDeclarations`, `BPI_2020_PermitLog`, `BPI_2020_PrepaidTravelCost`, `BPI_2020_RequestForPayment`
+
+Outputs:
+
+- per-log/per-method: `evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman/<log>/<method>/<log>.txt`
+- `results_everman/all_logs_results.csv`
+- `results_everman/average_results_per_method.csv`
+
+On our 17-log subset, the aggregate script printed mean accuracy `0.67` for `Activity-Context N-Grams PMI w_9` and `0.53` for `one_hot`. The paper headline numbers `0.64` and `0.50` are averages over the original 20-log benchmark.
+
+### Compare next-activity (author vs rerun)
+
+Author baseline: `rerun-group-5/output/author_results_everman/` (saved before the CPU rerun).
+
+```bash
+python rerun-group-5/export_author_next_activity_csv.py
+cp evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman/all_logs_results.csv \
+  rerun-group-5/output/next_activity_all_logs_results.csv
+python rerun-group-5/compare_next_activity_summary.py
+```
+
+Outputs:
+
+- `rerun-group-5/output/next_activity_comparison_summary.md`
+- `rerun-group-5/output/next_activity_comparison_mean_by_method.csv`
+- `rerun-group-5/output/next_activity_comparison_per_log_and_method.csv`
+
+On the 17-log subset we compared 423 overlapping (log, method) rows. Mean absolute deltas were accuracy `0.025` and weighted F1 `0.026`. Rows only in the author export (often Gamallo) are listed in the summary as author-only.
 
 ## 9. Runtime analysis
 
+In progress on CPU (Gamallo disabled, logs `BPIC15_1` and `BPIC19`).
+
 `BPIC15_1.xes.gz` and `BPIC19.xes.gz` stay in `event_logs/` for this experiment, even though those logs were omitted from the intrinsic rerun.
 
-In `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`, the deterministic `log_list` is set to `["BPIC15_1", "BPIC19"]`, and Gamallo is commented out because there is no CUDA GPU.
+In `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`, the deterministic `log_list` is already set to `["BPIC15_1", "BPIC19"]`, and Gamallo is commented out because there is no CUDA GPU.
 
 ```bash
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py --mode deterministic --repetitions 5
 ```
+
+The CSV is written to `results/runtime_results_5_repetitions_gamallo_19.csv`. Paper check: Act-Act no PMI w=3 on BPIC19 about `1.51` s.
+
+### Compare runtime (author vs rerun)
+
+The upstream repo does not ship a runtime CSV. If you still have the untouched file from the original clone, save it once as:
+
+```bash
+cp results/runtime_results_5_repetitions_gamallo_19.csv \
+  rerun-group-5/output/author_runtime_results_5_repetitions_gamallo_19.csv
+```
+
+After the rerun finishes:
+
+```bash
+cp results/runtime_results_5_repetitions_gamallo_19.csv \
+  rerun-group-5/output/runtime_results_5_repetitions_gamallo_19.csv
+python rerun-group-5/compare_runtime_summary.py
+```
+
+Outputs:
+
+- `rerun-group-5/output/runtime_comparison_summary.md`
+- `rerun-group-5/output/runtime_comparison_mean_by_method.csv` (full comparison only if author CSV exists)
+- `rerun-group-5/output/runtime_comparison_per_log_and_method.csv`
+
+Without an author baseline the script still writes a partial summary with our timings and the paper spot check for `Activity-Activitiy Co Occurrence N-Gram w_3` on `BPIC19`.
+
+## 10. Presentation
+
+For the course presentation, summarize:
+
+1. intrinsic rerun on 15 logs plus `rerun-group-5/output/intrinsic_comparison_summary.md`
+2. next-activity rerun on 17 logs plus `rerun-group-5/output/next_activity_comparison_summary.md`
+3. runtime on `BPIC15_1` and `BPIC19` plus `rerun-group-5/output/runtime_comparison_summary.md`
+4. which logs were omitted and why runtime forced a subset
+5. exact paper match is not required; compare trends and per-log behaviour
 
 ## Paper headline checks
 
