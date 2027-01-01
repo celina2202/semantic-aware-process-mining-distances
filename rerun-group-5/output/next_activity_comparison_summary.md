@@ -1,9 +1,9 @@
 # Next-activity (Evermann) comparison
 
 - Compared logs (17): BPIC12_O, BPIC12_W, BPIC13_closed_problems, BPIC13_incidents, BPIC13_open_problems, BPIC15_1, BPIC15_3, BPIC15_5, BPI_2020_DomesticDeclarations, BPI_2020_InternationalDeclarations, BPI_2020_PermitLog, BPI_2020_PrepaidTravelCost, BPI_2020_RequestForPayment, SEPSIS, Helpdesk, env_permit, nasa
-- Compared rows: 423
-- Missing in ours: 391
-- Missing in author: 0
+- Compared rows: 797
+- Missing in ours: 17
+- Missing in author: 2
 
 Metrics: `accuracy` (Evermann accuracy), `f1` (weighted F1 from result .txt).
 Author baseline: `rerun-group-5/output/author_results_everman/` (saved before rerun).
@@ -12,66 +12,66 @@ Author baseline: `rerun-group-5/output/author_results_everman/` (saved before re
 
 | Metric | Mean abs. delta |
 |---|---:|
-| accuracy | 0.025124 |
-| f1 | 0.026063 |
+| accuracy | 0.025945 |
+| f1 | 0.030509 |
 
 ## Mean across logs (accuracy / f1)
 
 | Method | n | acc. author | acc. ours | f1 author | f1 ours |
 |---|---:|---:|---:|---:|---:|
-| Activity-Activitiy Co Occurrence Bag Of Words PMI w_3 | 9 | 0.6946 | 0.6995 | 0.6303 | 0.6422 |
-| Activity-Activitiy Co Occurrence Bag Of Words PMI w_5 | 9 | 0.6986 | 0.6916 | 0.6424 | 0.6332 |
-| Activity-Activitiy Co Occurrence Bag Of Words PMI w_9 | 9 | 0.7135 | 0.7257 | 0.6626 | 0.6669 |
-| Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3 | 9 | 0.6976 | 0.6964 | 0.6437 | 0.6423 |
-| Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5 | 9 | 0.6812 | 0.6890 | 0.6135 | 0.6287 |
-| Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9 | 9 | 0.7108 | 0.7090 | 0.6633 | 0.6573 |
-| Activity-Activitiy Co Occurrence Bag Of Words w_3 | 9 | 0.6484 | 0.6372 | 0.5670 | 0.5587 |
-| Activity-Activitiy Co Occurrence Bag Of Words w_5 | 9 | 0.6445 | 0.6364 | 0.5625 | 0.5814 |
-| Activity-Activitiy Co Occurrence Bag Of Words w_9 | 9 | 0.6995 | 0.6930 | 0.6357 | 0.6289 |
-| Activity-Activitiy Co Occurrence N-Gram PMI w_3 | 9 | 0.7040 | 0.6866 | 0.6473 | 0.6264 |
-| Activity-Activitiy Co Occurrence N-Gram PMI w_5 | 9 | 0.7222 | 0.7184 | 0.6689 | 0.6676 |
-| Activity-Activitiy Co Occurrence N-Gram PMI w_9 | 9 | 0.7170 | 0.7149 | 0.6679 | 0.6591 |
-| Activity-Activitiy Co Occurrence N-Gram PPMI w_3 | 9 | 0.7019 | 0.7099 | 0.6497 | 0.6579 |
-| Activity-Activitiy Co Occurrence N-Gram PPMI w_5 | 9 | 0.7146 | 0.7190 | 0.6671 | 0.6741 |
-| Activity-Activitiy Co Occurrence N-Gram PPMI w_9 | 9 | 0.7199 | 0.7325 | 0.6727 | 0.6840 |
-| Activity-Activitiy Co Occurrence N-Gram w_3 | 9 | 0.7080 | 0.6804 | 0.6392 | 0.6079 |
-| Activity-Activitiy Co Occurrence N-Gram w_5 | 9 | 0.6986 | 0.6962 | 0.6430 | 0.6502 |
-| Activity-Activitiy Co Occurrence N-Gram w_9 | 9 | 0.7323 | 0.7294 | 0.6708 | 0.6684 |
-| Activity-Context Bag Of Words PMI w_3 | 9 | 0.7520 | 0.7470 | 0.7000 | 0.6990 |
-| Activity-Context Bag Of Words PMI w_5 | 9 | 0.7278 | 0.7508 | 0.6993 | 0.7039 |
-| Activity-Context Bag Of Words PMI w_9 | 9 | 0.7524 | 0.7489 | 0.7042 | 0.7058 |
-| Activity-Context Bag Of Words PPMI w_3 | 9 | 0.7491 | 0.7435 | 0.6935 | 0.6956 |
-| Activity-Context Bag Of Words PPMI w_5 | 9 | 0.7504 | 0.7539 | 0.7037 | 0.7086 |
-| Activity-Context Bag Of Words PPMI w_9 | 9 | 0.7478 | 0.7553 | 0.7074 | 0.7120 |
-| Activity-Context Bag Of Words w_3 | 9 | 0.7216 | 0.7389 | 0.6638 | 0.6795 |
-| Activity-Context Bag Of Words w_5 | 9 | 0.7307 | 0.7174 | 0.6865 | 0.6709 |
-| Activity-Context Bag Of Words w_9 | 9 | 0.7392 | 0.7380 | 0.6822 | 0.6836 |
-| Activity-Context N-Grams PMI w_3 | 9 | 0.7525 | 0.7484 | 0.6998 | 0.6992 |
-| Activity-Context N-Grams PMI w_5 | 9 | 0.7483 | 0.7527 | 0.7005 | 0.7048 |
-| Activity-Context N-Grams PMI w_9 | 9 | 0.7532 | 0.7488 | 0.7046 | 0.7026 |
-| Activity-Context N-Grams PPMI w_3 | 9 | 0.7419 | 0.7511 | 0.6851 | 0.6994 |
-| Activity-Context N-Grams PPMI w_5 | 9 | 0.7538 | 0.7290 | 0.7046 | 0.6818 |
-| Activity-Context N-Grams PPMI w_9 | 9 | 0.7519 | 0.7528 | 0.7032 | 0.7036 |
-| Activity-Context N-Grams w_3 | 9 | 0.7289 | 0.7236 | 0.6835 | 0.6630 |
-| Activity-Context N-Grams w_5 | 9 | 0.7416 | 0.7170 | 0.6836 | 0.6665 |
-| Activity-Context N-Grams w_9 | 9 | 0.7324 | 0.7421 | 0.6884 | 0.6877 |
-| Bose 2009 Substitution Scores w_3 | 9 | 0.6992 | 0.6771 | 0.6283 | 0.6015 |
-| Bose 2009 Substitution Scores w_5 | 9 | 0.6937 | 0.7154 | 0.6272 | 0.6556 |
-| Bose 2009 Substitution Scores w_9 | 9 | 0.6259 | 0.6273 | 0.5507 | 0.5574 |
-| Chiorrini 2022 Embedding Process Structure | 9 | 0.4281 | 0.4392 | 0.3217 | 0.3466 |
-| De Koninck 2018 act2vec CBOW w_3 | 9 | 0.7280 | 0.7345 | 0.6797 | 0.6843 |
-| De Koninck 2018 act2vec CBOW w_5 | 9 | 0.7349 | 0.7175 | 0.6856 | 0.6720 |
-| De Koninck 2018 act2vec CBOW w_9 | 9 | 0.7134 | 0.7250 | 0.6620 | 0.6848 |
-| De Koninck 2018 act2vec skip-gram w_3 | 9 | 0.7148 | 0.6982 | 0.6628 | 0.6413 |
-| De Koninck 2018 act2vec skip-gram w_5 | 9 | 0.6920 | 0.6966 | 0.6398 | 0.6456 |
-| De Koninck 2018 act2vec skip-gram w_9 | 9 | 0.6631 | 0.6705 | 0.5984 | 0.6041 |
-| one_hot | 9 | 0.6272 | 0.6526 | 0.5451 | 0.5794 |
+| Activity-Activitiy Co Occurrence Bag Of Words PMI w_3 | 17 | 0.5907 | 0.5958 | 0.5280 | 0.5349 |
+| Activity-Activitiy Co Occurrence Bag Of Words PMI w_5 | 17 | 0.5923 | 0.5884 | 0.5370 | 0.5264 |
+| Activity-Activitiy Co Occurrence Bag Of Words PMI w_9 | 17 | 0.6031 | 0.6065 | 0.5477 | 0.5447 |
+| Activity-Activitiy Co Occurrence Bag Of Words PPMI w_3 | 17 | 0.5946 | 0.5982 | 0.5341 | 0.5371 |
+| Activity-Activitiy Co Occurrence Bag Of Words PPMI w_5 | 17 | 0.5872 | 0.5844 | 0.5212 | 0.5216 |
+| Activity-Activitiy Co Occurrence Bag Of Words PPMI w_9 | 17 | 0.5989 | 0.5988 | 0.5452 | 0.5368 |
+| Activity-Activitiy Co Occurrence Bag Of Words w_3 | 17 | 0.5429 | 0.5392 | 0.4637 | 0.4579 |
+| Activity-Activitiy Co Occurrence Bag Of Words w_5 | 17 | 0.5403 | 0.5368 | 0.4620 | 0.4679 |
+| Activity-Activitiy Co Occurrence Bag Of Words w_9 | 17 | 0.5757 | 0.5717 | 0.5085 | 0.5051 |
+| Activity-Activitiy Co Occurrence N-Gram PMI w_3 | 17 | 0.5950 | 0.5888 | 0.5360 | 0.5276 |
+| Activity-Activitiy Co Occurrence N-Gram PMI w_5 | 17 | 0.6070 | 0.6107 | 0.5482 | 0.5533 |
+| Activity-Activitiy Co Occurrence N-Gram PMI w_9 | 17 | 0.6135 | 0.6064 | 0.5632 | 0.5453 |
+| Activity-Activitiy Co Occurrence N-Gram PPMI w_3 | 17 | 0.5899 | 0.5961 | 0.5322 | 0.5352 |
+| Activity-Activitiy Co Occurrence N-Gram PPMI w_5 | 17 | 0.6004 | 0.6060 | 0.5471 | 0.5517 |
+| Activity-Activitiy Co Occurrence N-Gram PPMI w_9 | 17 | 0.6059 | 0.6082 | 0.5546 | 0.5519 |
+| Activity-Activitiy Co Occurrence N-Gram w_3 | 17 | 0.5936 | 0.5714 | 0.5289 | 0.5006 |
+| Activity-Activitiy Co Occurrence N-Gram w_5 | 17 | 0.5879 | 0.5804 | 0.5279 | 0.5258 |
+| Activity-Activitiy Co Occurrence N-Gram w_9 | 17 | 0.6057 | 0.6059 | 0.5423 | 0.5395 |
+| Activity-Context Bag Of Words PMI w_3 | 17 | 0.6592 | 0.6605 | 0.6110 | 0.6145 |
+| Activity-Context Bag Of Words PMI w_5 | 17 | 0.6520 | 0.6673 | 0.6179 | 0.6229 |
+| Activity-Context Bag Of Words PMI w_9 | 17 | 0.6706 | 0.6684 | 0.6268 | 0.6268 |
+| Activity-Context Bag Of Words PPMI w_3 | 17 | 0.6539 | 0.6543 | 0.6051 | 0.6079 |
+| Activity-Context Bag Of Words PPMI w_5 | 17 | 0.6672 | 0.6690 | 0.6245 | 0.6265 |
+| Activity-Context Bag Of Words PPMI w_9 | 17 | 0.6686 | 0.6730 | 0.6272 | 0.6304 |
+| Activity-Context Bag Of Words w_3 | 17 | 0.6241 | 0.6278 | 0.5636 | 0.5761 |
+| Activity-Context Bag Of Words w_5 | 17 | 0.6238 | 0.6391 | 0.5775 | 0.5928 |
+| Activity-Context Bag Of Words w_9 | 17 | 0.6449 | 0.6510 | 0.5887 | 0.6060 |
+| Activity-Context N-Grams PMI w_3 | 17 | 0.6628 | 0.6575 | 0.6138 | 0.6093 |
+| Activity-Context N-Grams PMI w_5 | 17 | 0.6689 | 0.6718 | 0.6241 | 0.6283 |
+| Activity-Context N-Grams PMI w_9 | 17 | 0.6700 | 0.6686 | 0.6257 | 0.6248 |
+| Activity-Context N-Grams PPMI w_3 | 17 | 0.6616 | 0.6617 | 0.6109 | 0.6123 |
+| Activity-Context N-Grams PPMI w_5 | 17 | 0.6727 | 0.6567 | 0.6259 | 0.6120 |
+| Activity-Context N-Grams PPMI w_9 | 17 | 0.6685 | 0.6712 | 0.6256 | 0.6267 |
+| Activity-Context N-Grams w_3 | 17 | 0.6232 | 0.6351 | 0.5760 | 0.5814 |
+| Activity-Context N-Grams w_5 | 17 | 0.6393 | 0.6335 | 0.5859 | 0.5850 |
+| Activity-Context N-Grams w_9 | 17 | 0.6437 | 0.6585 | 0.5994 | 0.6114 |
+| Bose 2009 Substitution Scores w_3 | 17 | 0.5601 | 0.5352 | 0.5004 | 0.4775 |
+| Bose 2009 Substitution Scores w_5 | 17 | 0.5538 | 0.5508 | 0.4974 | 0.5004 |
+| Bose 2009 Substitution Scores w_9 | 17 | 0.5096 | 0.5062 | 0.4497 | 0.4525 |
+| Chiorrini 2022 Embedding Process Structure | 17 | 0.3708 | 0.3645 | 0.2796 | 0.2779 |
+| De Koninck 2018 act2vec CBOW w_3 | 17 | 0.6022 | 0.6126 | 0.5483 | 0.5567 |
+| De Koninck 2018 act2vec CBOW w_5 | 17 | 0.6076 | 0.5955 | 0.5527 | 0.5419 |
+| De Koninck 2018 act2vec CBOW w_9 | 17 | 0.5895 | 0.5885 | 0.5358 | 0.5384 |
+| De Koninck 2018 act2vec skip-gram w_3 | 17 | 0.5832 | 0.5584 | 0.5280 | 0.5019 |
+| De Koninck 2018 act2vec skip-gram w_5 | 17 | 0.5691 | 0.5641 | 0.5152 | 0.5094 |
+| De Koninck 2018 act2vec skip-gram w_9 | 17 | 0.5472 | 0.5373 | 0.4859 | 0.4718 |
+| one_hot | 15 | 0.5240 | 0.5514 | 0.6404 | 0.4930 |
 
 ## Paper headline methods (mean over our 17 logs)
 
-- **Activity-Context N-Grams PMI w_9**: accuracy author 0.7532, ours 0.7488 (paper: ~0.64 on the full 20-log benchmark).
-- **one_hot**: accuracy author 0.6272, ours 0.6526 (paper: ~0.50 on the full 20-log benchmark (random baseline)).
+- **Activity-Context N-Grams PMI w_9**: accuracy author 0.6700, ours 0.6686 (paper: ~0.64 on the full 20-log benchmark).
+- **one_hot**: accuracy author 0.5240, ours 0.5514 (paper: ~0.50 on the full 20-log benchmark (random baseline)).
 
 ## Author-only rows
 
-391 author (log, method) pairs have no rerun row (typically Gamallo or other methods skipped on CPU).
+17 author (log, method) pairs have no rerun row (typically Gamallo or other methods skipped on CPU).

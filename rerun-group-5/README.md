@@ -156,14 +156,21 @@ Outputs:
 - `results_everman/all_logs_results.csv`
 - `results_everman/average_results_per_method.csv`
 
+After a resume, `next_activity_prediction_everman.py` may leave `all_logs_results.csv` covering only the last batch. Rebuild both aggregate CSVs from the `.txt` tree:
+
+```bash
+python rerun-group-5/scripts/export_rerun_next_activity_csv.py
+```
+
+`additional_scripts/calculate_next_activity_results_everman.py` prints plots and per-method means; it does not update `all_logs_results.csv`.
+
 ### Compare next-activity (author vs rerun)
 
 Author baseline: `rerun-group-5/output/author_results_everman/` (saved before the CPU rerun).
 
 ```bash
 python rerun-group-5/scripts/export_author_next_activity_csv.py
-cp evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman/all_logs_results.csv \
-  rerun-group-5/output/next_activity_all_logs_results.csv
+python rerun-group-5/scripts/export_rerun_next_activity_csv.py
 python rerun-group-5/scripts/compare_next_activity_summary.py
 ```
 
