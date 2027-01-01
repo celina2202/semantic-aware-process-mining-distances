@@ -4,6 +4,16 @@ This folder documents how we reran the ICPM 2025 evaluation from Kirchmann et al
 
 Paper headline numbers are averages over the original log sets. Our intrinsic comparison uses 15 recomputed logs, so we compare per log and by subset mean. We do not treat a subset average as the paper headline `0.75`.
 
+## Status (latest)
+
+| Evaluation | Scope | State | Comparison artifact |
+|---|---|---|---|
+| Intrinsic | 15 logs, paper protocol | Done | `output/intrinsic_comparison_summary.md` |
+| Next-activity (Evermann) | 17 logs, CPU (no Gamallo) | Done | `output/next_activity_comparison_summary.md` |
+| Runtime (deterministic) | `BPIC15_1` + `BPIC19`, 5 reps, CPU (no Gamallo) | Done | `output/runtime_comparison_summary.md` (ours vs paper spot check; no author runtime CSV in repo) |
+
+All three reruns use the existing repository scripts. Group-specific helpers and baselines live under `rerun-group-5/`.
+
 ## 1. Create the environment
 
 The repository needs Python 3.11.
@@ -173,28 +183,32 @@ On the 17-log subset we compared 423 overlapping (log, method) rows. Mean absolu
 
 ## 9. Runtime analysis
 
-In progress on CPU (Gamallo disabled, logs `BPIC15_1` and `BPIC19`).
+Completed on CPU (Gamallo disabled). Logs: `BPIC15_1` and `BPIC19`, five repetitions per method, 48 distance functions per log (96 rows in the CSV).
 
-`BPIC15_1.xes.gz` and `BPIC19.xes.gz` stay in `event_logs/` for this experiment, even though those logs were omitted from the intrinsic rerun.
+Configuration in `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`:
 
-In `evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py`, the deterministic `log_list` is already set to `["BPIC15_1", "BPIC19"]`, and Gamallo is commented out because there is no CUDA GPU.
+- deterministic `log_list = ["BPIC15_1", "BPIC19"]`
+- Gamallo autoencoder commented out (no CUDA GPU)
 
 ```bash
 PYTHONPATH=. python evaluation/evaluation_of_activity_distances/runtime_analysis/runtime_analysis.py --mode deterministic --repetitions 5
 ```
 
-The CSV is written to `results/runtime_results_5_repetitions_gamallo_19.csv`. Paper check: Act-Act no PMI w=3 on BPIC19 about `1.51` s.
+Main output: `results/runtime_results_5_repetitions_gamallo_19.csv` (copy kept at `rerun-group-5/output/runtime_results_5_repetitions_gamallo_19.csv`).
 
-### Compare runtime (author vs rerun)
+Notable timings on our machine (average seconds over five runs):
 
-The upstream repo does not ship a runtime CSV. If you still have the untouched file from the original clone, save it once as:
+| Method | BPIC15_1 | BPIC19 |
+|---|---:|---:|
+| `Activity-Activitiy Co Occurrence N-Gram w_3` (paper Act-Act, no PMI) | 1.04 | **0.80** |
+| Chiorrini process structure | 134.10 | 0.61 |
+| Chiorrini process structure **discovery** | 1178.42 (~20 min) | 25.03 |
 
-```bash
-cp results/runtime_results_5_repetitions_gamallo_19.csv \
-  rerun-group-5/output/author_runtime_results_5_repetitions_gamallo_19.csv
-```
+Paper spot check: Act-Act no PMI w=3 on `BPIC19` is about **1.51 s** in the paper; we measured **0.80 s**. Trends match (fast count-based methods, slow discovery on large logs), but absolute seconds depend on hardware.
 
-After the rerun finishes:
+We did not save a separate author runtime CSV before the rerun (the upstream repo does not ship one). Comparison is therefore rerun timings plus paper spot checks, not author deltas.
+
+### Compare runtime
 
 ```bash
 cp results/runtime_results_5_repetitions_gamallo_19.csv \
@@ -204,22 +218,35 @@ python rerun-group-5/compare_runtime_summary.py
 
 Outputs:
 
-- `rerun-group-5/output/runtime_comparison_summary.md`
-- `rerun-group-5/output/runtime_comparison_mean_by_method.csv` (full comparison only if author CSV exists)
-- `rerun-group-5/output/runtime_comparison_per_log_and_method.csv`
+- `rerun-group-5/output/runtime_comparison_summary.md` (written; lists all 96 rows and paper spot check)
+- `rerun-group-5/output/runtime_comparison_mean_by_method.csv` (only if `output/author_runtime_results_5_repetitions_gamallo_19.csv` exists)
+- `rerun-group-5/output/runtime_comparison_per_log_and_method.csv` (same)
 
-Without an author baseline the script still writes a partial summary with our timings and the paper spot check for `Activity-Activitiy Co Occurrence N-Gram w_3` on `BPIC19`.
+Optional full author vs rerun comparison if you obtain the original authors’ runtime file:
+
+```bash
+cp /path/to/author/runtime_results_5_repetitions_gamallo_19.csv \
+  rerun-group-5/output/author_runtime_results_5_repetitions_gamallo_19.csv
+python rerun-group-5/compare_runtime_summary.py
+```
 
 ## 10. Presentation
 
 For the course presentation, summarize:
 
-1. intrinsic rerun on 15 logs plus `rerun-group-5/output/intrinsic_comparison_summary.md`
-2. next-activity rerun on 17 logs plus `rerun-group-5/output/next_activity_comparison_summary.md`
-3. runtime on `BPIC15_1` and `BPIC19` plus `rerun-group-5/output/runtime_comparison_summary.md`
-4. which logs were omitted and why runtime forced a subset
-5. exact paper match is not required; compare trends and per-log behaviour
+1. **Intrinsic** — 15 logs; author vs rerun in `output/intrinsic_comparison_summary.md` (small mean deltas; Act-Act N-Gram PMI w=3 `I_nn` ~0.73 on both sides).
+2. **Next-activity** — 17 logs, CPU, no Gamallo; `output/next_activity_comparison_summary.md` (423 overlapping rows; |Δ| accuracy ~0.025).
+3. **Runtime** — `BPIC15_1` + `BPIC19`; `output/runtime_comparison_summary.md`; discuss Chiorrini discovery cost on `BPIC15_1` and paper vs our Act-Act w=3 time on `BPIC19`.
+4. **Scope** — which logs were omitted per experiment and why (time, CPU, unfinished Evermann runs).
+5. **Replication stance** — exact paper headline averages are not required; show per-log / subset comparisons and qualitative agreement.
 
 ## Paper headline checks
 
-Act-Act seq. PMI w=3 nearest neighbour `0.75`, triplet `0.83`; substitution scores w=3 `0.61`; act2vec CBOW w=3 `0.58`; next-activity Act-Context seq. PMI w=9 `0.64`; Evermann random init `0.50`; runtime Act-Act no PMI w=3 on BPIC19 `1.51` s.
+| Claim (paper) | Our note |
+|---|---|
+| Act-Act seq. PMI w=3 `I_nn` / `I_tri` ~ `0.75` / `0.83` | Subset means in intrinsic comparison (~0.73 `I_nn` for PMI w=3); 15 logs only |
+| Substitution scores w=3 ~ `0.61` | See intrinsic mean-by-method CSV |
+| act2vec CBOW w=3 ~ `0.58` | See intrinsic mean-by-method CSV |
+| Next-activity Act-Context seq. PMI w=9 ~ `0.64` | 17-log rerun mean ~0.67; author backup ~0.75 on same subset |
+| Evermann random (`one_hot`) ~ `0.50` | 17-log rerun mean ~0.53 |
+| Runtime Act-Act no PMI w=3 on `BPIC19` ~ `1.51` s | We measured **0.80** s on this CPU host |
