@@ -10,7 +10,7 @@ This folder documents how we reran the ICPM 2025 evaluation from Kirchmann et al
 | Next-activity (Evermann) | 17 logs, CPU (no Gamallo) | Done | `output/next_activity_comparison_summary.md` |
 | Runtime (deterministic) | `BPIC15_1` + `BPIC19`, 5 reps, CPU (no Gamallo) | Done | `output/runtime_comparison_summary.md` |
 
-All three reruns use the existing repository scripts. Group-specific helpers and baselines live under `rerun-group-5/`.
+All three reruns use the existing repository scripts. Group-specific helpers live under `rerun-group-5/scripts/`; baselines and comparison outputs under `rerun-group-5/output/`.
 
 ## 1. Create the environment
 
@@ -94,7 +94,7 @@ cp results/activity_distances/intrinsic_summary/intrinsic_results_per_log_and_me
 ## 7. Compare author and rerun results
 
 ```bash
-python rerun-group-5/compare_intrinsic_summary.py
+python rerun-group-5/scripts/compare_intrinsic_summary.py
 ```
 
 The shipped exporter swaps `I_nn` and `I_prec` relative to the paper. The comparison script remaps both CSVs so `I_nn` is nearest neighbour (`precision@1`). It compares only the 15 recomputed logs.
@@ -161,10 +161,10 @@ Outputs:
 Author baseline: `rerun-group-5/output/author_results_everman/` (saved before the CPU rerun).
 
 ```bash
-python rerun-group-5/export_author_next_activity_csv.py
+python rerun-group-5/scripts/export_author_next_activity_csv.py
 cp evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman/all_logs_results.csv \
   rerun-group-5/output/next_activity_all_logs_results.csv
-python rerun-group-5/compare_next_activity_summary.py
+python rerun-group-5/scripts/compare_next_activity_summary.py
 ```
 
 Outputs:
@@ -190,26 +190,28 @@ PYTHONPATH=. python evaluation/evaluation_of_activity_distances/runtime_analysis
 
 Main output: `results/runtime_results_5_repetitions_gamallo_19.csv` (copy kept at `rerun-group-5/output/runtime_results_5_repetitions_gamallo_19.csv`).
 
-The upstream repo does not ship a runtime CSV. We did not save a separate author runtime file before the rerun.
+Unlike sections 3 and 8, we had nothing to copy beforehand (no author runtime csv available). `compare_runtime_summary.py` can only do a full author-vs-rerun delta table if you obtain a separate file from the authors or transcribe the paper’s runtime table into the same CSV schema.
 
 ### Compare runtime
 
 ```bash
 cp results/runtime_results_5_repetitions_gamallo_19.csv \
   rerun-group-5/output/runtime_results_5_repetitions_gamallo_19.csv
-python rerun-group-5/compare_runtime_summary.py
+python rerun-group-5/scripts/compare_runtime_summary.py
 ```
 
-Outputs:
+Without `output/author_runtime_results_5_repetitions_gamallo_19.csv`, the script writes only `runtime_comparison_summary.md` (rerun timings; no author delta CSVs).
+
+Outputs when an author file is present:
 
 - `rerun-group-5/output/runtime_comparison_summary.md`
-- `rerun-group-5/output/runtime_comparison_mean_by_method.csv` (only if `output/author_runtime_results_5_repetitions_gamallo_19.csv` exists)
-- `rerun-group-5/output/runtime_comparison_per_log_and_method.csv` (same)
+- `rerun-group-5/output/runtime_comparison_mean_by_method.csv`
+- `rerun-group-5/output/runtime_comparison_per_log_and_method.csv`
 
-Optional author vs rerun comparison if you obtain the authors’ runtime file:
+To enable full comparison, add a baseline from outside this repo (authors’ export or paper table transcribed to columns `activity_function_name`, `log`, `average_duration`):
 
 ```bash
 cp /path/to/author/runtime_results_5_repetitions_gamallo_19.csv \
   rerun-group-5/output/author_runtime_results_5_repetitions_gamallo_19.csv
-python rerun-group-5/compare_runtime_summary.py
+python rerun-group-5/scripts/compare_runtime_summary.py
 ```

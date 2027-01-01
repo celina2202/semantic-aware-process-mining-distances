@@ -22,10 +22,11 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-GROUP_DIR = Path(__file__).resolve().parent
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent
+GROUP_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = GROUP_DIR / "output"
 AUTHOR_CSV = OUTPUT_DIR / "author_runtime_results_5_repetitions_gamallo_19.csv"
-OURS_CSV = GROUP_DIR.parent / "results/runtime_results_5_repetitions_gamallo_19.csv"
+OURS_CSV = REPO_ROOT / "results/runtime_results_5_repetitions_gamallo_19.csv"
 OURS_CSV_COPY = OUTPUT_DIR / "runtime_results_5_repetitions_gamallo_19.csv"
 
 METRIC = "average_duration"

@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-GROUP_DIR = Path(__file__).resolve().parent
+GROUP_DIR = Path(__file__).resolve().parent.parent
 AUTHOR_ROOT = GROUP_DIR / "output" / "author_results_everman"
 OUT_CSV = GROUP_DIR / "output" / "author_next_activity_all_logs_results.csv"
 

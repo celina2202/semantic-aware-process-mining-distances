@@ -18,11 +18,12 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-GROUP_DIR = Path(__file__).resolve().parent
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent
+GROUP_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = GROUP_DIR / "output"
 AUTHOR_CSV = OUTPUT_DIR / "author_next_activity_all_logs_results.csv"
 OURS_CSV = (
-    GROUP_DIR.parent
+    REPO_ROOT
     / "evaluation/evaluation_of_activity_distances/next_activity_prediction/results_everman/all_logs_results.csv"
 )
 OURS_CSV_COPY = OUTPUT_DIR / "next_activity_all_logs_results.csv"
@@ -53,7 +54,7 @@ RELEVANT_LOGS = (
 def ensure_author_csv() -> None:
     if AUTHOR_CSV.is_file():
         return
-    exporter = GROUP_DIR / "export_author_next_activity_csv.py"
+    exporter = GROUP_DIR / "scripts" / "export_author_next_activity_csv.py"
     subprocess.run([sys.executable, str(exporter)], check=True)
 
 

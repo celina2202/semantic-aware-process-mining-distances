@@ -17,7 +17,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-GROUP_DIR = Path(__file__).resolve().parent
+GROUP_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = GROUP_DIR / "output"
 AUTHOR_CSV = OUTPUT_DIR / "author_intrinsic_results_per_log_and_method.csv"
 OURS_CSV = OUTPUT_DIR / "intrinsic_results_per_log_and_method.csv"
